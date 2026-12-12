@@ -1,7 +1,6 @@
 <!-- ky-reader:start -->
-<p align="center"><a href="../../README.md"><img src="../../assets/ky/mark.svg" alt="Home" width="24"/></a> &nbsp; <a href="step-1.md">한국어</a> &nbsp; · &nbsp; <a href="../../en/README.md">English overview</a> &nbsp; · &nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=ko#project=Pokemon-Brand-Analysis-Project&amp;view=doc&amp;file=docs%2Frevisions%2Fstep-1.md"><strong>웹에서 보기 ↗</strong></a></p>
-<p align="center"><a href="#reading-level-1"><img src="../../assets/ky/l1.svg" alt="Level 1 · Beginner" width="16%"/></a> <a href="#reading-level-2"><img src="../../assets/ky/l2.svg" alt="Level 2 · Explorer" width="16%"/></a> <a href="#reading-level-3"><img src="../../assets/ky/l3.svg" alt="Level 3 · Practitioner" width="16%"/></a> <a href="#reading-level-4"><img src="../../assets/ky/l4.svg" alt="Level 4 · Advanced" width="16%"/></a> <a href="#reading-level-5"><img src="../../assets/ky/l5.svg" alt="Level 5 · Expert" width="16%"/></a></p>
-<p align="center"><img src="../../assets/ky/rule.svg" alt="" width="560"/></p>
+<p><a href="../../README.md">프로젝트</a> &nbsp;·&nbsp; <a href="step-1.md">한국어</a> &nbsp;·&nbsp; <a href="../../en/README.md">English overview</a> &nbsp;·&nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=ko#project=Pokemon-Brand-Analysis-Project&amp;view=doc&amp;file=docs%2Frevisions%2Fstep-1.md">웹에서 보기 ↗</a></p>
+<p><a href="#reading-level-1">LEVEL 1</a> &nbsp;·&nbsp; <a href="#reading-level-2">LEVEL 2</a> &nbsp;·&nbsp; <a href="#reading-level-3">LEVEL 3</a> &nbsp;·&nbsp; <a href="#reading-level-4">LEVEL 4</a> &nbsp;·&nbsp; <a href="#reading-level-5">LEVEL 5</a></p>
 <!-- ky-reader:end -->
 
 <a id="-1차--리뷰-감성과-소셜-nps-파이프라인"></a>
@@ -15,8 +14,6 @@
 <summary><strong>LEVEL 1 · Beginner — 목적과 동작부터</strong></summary>
 
 <a id="reading-level-1"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## LEVEL 1 - Beginner
 
@@ -32,7 +29,7 @@
 
 ### LEVEL 1·1차 식품 리뷰의 점수와 소셜 NPS
 
-**리뷰의 별점이 있으면 그 점수를 먼저 읽고 없을 때만 문장으로 점수를 추정합니다. 3점 안에는 실제 중립뿐 아니라 API 실패도 들어갈 수 있습니다.**
+리뷰의 별점이 있으면 그 점수를 먼저 읽고 없을 때만 문장으로 점수를 추정합니다. 3점 안에는 실제 중립뿐 아니라 API 실패도 들어갈 수 있습니다.
 
 추천 비율에서 비추천 비율을 뺀 값이 어떤 입력과 규칙에서 나왔는지 먼저 확인하세요.
 
@@ -45,15 +42,12 @@
 
 [동일 수준 프로젝트 안내](../%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A81.md)
 
-
 </details>
 
 <details>
 <summary><strong>LEVEL 2 · Explorer — 구성과 연결 원리</strong></summary>
 
 <a id="reading-level-2"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## LEVEL 2 - Explorer
 
@@ -82,15 +76,12 @@
 
 [동일 수준 프로젝트 안내](../%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A82.md)
 
-
 </details>
 
 <details>
 <summary><strong>LEVEL 3 · Practitioner — 준비·실행·결과 확인</strong></summary>
 
 <a id="reading-level-3"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## LEVEL 3 - Practitioner
 
@@ -106,7 +97,7 @@
 
 ### LEVEL 3·1차 식품 리뷰의 점수와 소셜 NPS
 
-**1차 리뷰 입력을 지정하고 별점 존재 여부, 실제 점수 함수 구간, 외부 요청 사용 여부를 확인하세요.**
+1차 리뷰 입력을 지정하고 별점 존재 여부, 실제 점수 함수 구간, 외부 요청 사용 여부를 확인하세요.
 
 GOOGLE_API_KEY와 설치 셀은 새 요청 전에 점검합니다. 예전 설명 표 대신 실행 함수와 로그의 최종 실패 3점을 기준으로 계산을 읽습니다.
 
@@ -119,15 +110,12 @@ GOOGLE_API_KEY와 설치 셀은 새 요청 전에 점검합니다. 예전 설명
 
 [동일 수준 프로젝트 안내](../%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A83.md)
 
-
 </details>
 
 <details>
 <summary><strong>LEVEL 4 · Advanced — 구현·설계·실패 처리</strong></summary>
 
 <a id="reading-level-4"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## LEVEL 4 - Advanced
 
@@ -143,7 +131,7 @@ GOOGLE_API_KEY와 설치 셀은 새 요청 전에 점검합니다. 예전 설명
 
 ### LEVEL 4·1차 식품 리뷰의 점수와 소셜 NPS
 
-**첫 발견 위치 기반 가중치는 반복 빈도 분석과 다르며 부정어 규칙은 제한적입니다.**
+첫 발견 위치 기반 가중치는 반복 빈도 분석과 다르며 부정어 규칙은 제한적입니다.
 
 점수 변환 경로가 다른 자료를 같은 추천/비추천으로 압축할 때 측정 오차가 전파됩니다. 반올림한 비율을 먼저 뺀다는 계산 순서도 보존해야 합니다.
 
@@ -156,7 +144,6 @@ GOOGLE_API_KEY와 설치 셀은 새 요청 전에 점검합니다. 예전 설명
 
 [동일 수준 프로젝트 안내](../%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A84.md)
 
-
 </details>
 
 <details>
@@ -164,15 +151,13 @@ GOOGLE_API_KEY와 설치 셀은 새 요청 전에 점검합니다. 예전 설명
 
 <a id="reading-level-5"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## LEVEL 5 - Expert
 
 <a id="semantic-review-level-5"></a>
 
 ### LEVEL 5·1차 식품 리뷰의 점수와 소셜 NPS
 
-**실제 별점 우선·키워드 구간·LLM 실패 3점·비율 반올림 후 차를 계산하는 구현을 측정 정의로 고정합니다.**
+실제 별점 우선·키워드 구간·LLM 실패 3점·비율 반올림 후 차를 계산하는 구현을 측정 정의로 고정합니다.
 
 설문형 NPS와 동치로 간주할 수 없고 중립 비율에는 실패 대체가 섞일 수 있으므로 원 로그·분모·점수 출처를 함께 검토합니다.
 
@@ -197,19 +182,15 @@ GOOGLE_API_KEY와 설치 셀은 새 요청 전에 점검합니다. 예전 설명
 
 <a id="-이-단계에서-하는-일"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 연구 목적
 
-**실제 별점이 있으면 먼저 이용하고, 없으면 키워드 또는 선택한 Gemini API로 1~5점을 추정합니다.**
+실제 별점이 있으면 먼저 이용하고, 없으면 키워드 또는 선택한 Gemini API로 1~5점을 추정합니다.
 
 리뷰 기반 소셜 NPS와 0~10점 추천 의향 설문 기반 NPS를 구분해 읽습니다.
 
 <a name="features"></a>
 
 <a id="-주요-기능과-처리-방식"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 방법과 구현
 
@@ -224,8 +205,6 @@ GOOGLE_API_KEY와 설치 셀은 새 요청 전에 점검합니다. 예전 설명
 
 <a id="-입력--처리--출력"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 입력·처리·출력
 
 | 입력 | 처리 | 출력 |
@@ -237,8 +216,6 @@ GOOGLE_API_KEY와 설치 셀은 새 요청 전에 점검합니다. 예전 설명
 <a name="files"></a>
 
 <a id="-파일과-핵심-처리"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 파일별 역할
 
@@ -258,12 +235,9 @@ GOOGLE_API_KEY와 설치 셀은 새 요청 전에 점검합니다. 예전 설명
 | :--- | :--- |
 | <a id="layout18-table-25-row-1"></a> [1차/brand_nps_auto_pipeline_v2.ipynb](../../1%EC%B0%A8/brand_nps_auto_pipeline_v2.ipynb) | 셀 5: `setup_nanumgothic_style`<br>셀 9: `fetch_html` · `is_allowed_by_robots` · `build_page_url` · `extract_rating_from_row` · `extract_cafe24_review_rows` · `guess_review_elements` · `collect_reviews_auto`<br>셀 16: `_is_negated` · `score_review_keyword` · `classify_nps`<br>셀 17: `get_gemini_client` · `build_keyword_reference_block` · `_build_batch_prompt` · `score_reviews_llm_batch`<br>셀 27: `parse_keyword_field` |
 
-
 <a name="setup"></a>
 
 <a id="️-환경과-설정"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 실행 환경과 설정
 
@@ -278,8 +252,6 @@ GOOGLE_API_KEY와 설치 셀은 새 요청 전에 점검합니다. 예전 설명
 
 <a id="-준비와-사용-순서"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 실행 순서
 
 1.
@@ -293,11 +265,9 @@ GOOGLE_API_KEY와 설치 셀은 새 요청 전에 점검합니다. 예전 설명
 
 <a id="-결과를-읽는-방법"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 결과와 해석
 
-**키워드 함수의 점수 구간은 노트북 앞부분의 이전 설명표와 다른 부분이 있어 실제 함수 기준으로 읽어야 합니다.**
+키워드 함수의 점수 구간은 노트북 앞부분의 이전 설명표와 다른 부분이 있어 실제 함수 기준으로 읽어야 합니다.
 
 반복 키워드 전체 횟수가 아니라 처음 찾은 위치를 중심으로 가중치를 적용합니다.
 
@@ -306,8 +276,6 @@ LLM 경로는 리뷰 본문을 외부 API로 보내며, 재시도·배치 분할
 <a name="limits"></a>
 
 <a id="️-알려진-제약과-확인-지점"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 제약과 확인 사항
 
@@ -321,8 +289,6 @@ LLM 경로는 리뷰 본문을 외부 API로 보내며, 재시도·배치 분할
 <a name="changes"></a>
 
 <a id="-이전-단계와의-변화"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 직전 단계와 비교
 
@@ -348,4 +314,3 @@ LLM 경로는 리뷰 본문을 외부 API로 보내며, 재시도·배치 분할
 [프로젝트](../../README.md) · [전체 차수](../REVISION_INDEX.md) · [자료 폴더](../../1%EC%B0%A8) · [2차](step-2.md)
 
 </details>
-

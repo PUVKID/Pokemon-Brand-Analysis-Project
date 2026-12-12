@@ -1,7 +1,6 @@
 <!-- ky-reader:start -->
-<p align="center"><a href="../../README.md"><img src="../../assets/ky/mark.svg" alt="Home" width="24"/></a> &nbsp; <a href="step-2.md">한국어</a> &nbsp; · &nbsp; <a href="../../en/README.md">English overview</a> &nbsp; · &nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=ko#project=Pokemon-Brand-Analysis-Project&amp;view=doc&amp;file=docs%2Frevisions%2Fstep-2.md"><strong>웹에서 보기 ↗</strong></a></p>
-<p align="center"><a href="#reading-level-1"><img src="../../assets/ky/l1.svg" alt="Level 1 · Beginner" width="16%"/></a> <a href="#reading-level-2"><img src="../../assets/ky/l2.svg" alt="Level 2 · Explorer" width="16%"/></a> <a href="#reading-level-3"><img src="../../assets/ky/l3.svg" alt="Level 3 · Practitioner" width="16%"/></a> <a href="#reading-level-4"><img src="../../assets/ky/l4.svg" alt="Level 4 · Advanced" width="16%"/></a> <a href="#reading-level-5"><img src="../../assets/ky/l5.svg" alt="Level 5 · Expert" width="16%"/></a></p>
-<p align="center"><img src="../../assets/ky/rule.svg" alt="" width="560"/></p>
+<p><a href="../../README.md">프로젝트</a> &nbsp;·&nbsp; <a href="step-2.md">한국어</a> &nbsp;·&nbsp; <a href="../../en/README.md">English overview</a> &nbsp;·&nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=ko#project=Pokemon-Brand-Analysis-Project&amp;view=doc&amp;file=docs%2Frevisions%2Fstep-2.md">웹에서 보기 ↗</a></p>
+<p><a href="#reading-level-1">LEVEL 1</a> &nbsp;·&nbsp; <a href="#reading-level-2">LEVEL 2</a> &nbsp;·&nbsp; <a href="#reading-level-3">LEVEL 3</a> &nbsp;·&nbsp; <a href="#reading-level-4">LEVEL 4</a> &nbsp;·&nbsp; <a href="#reading-level-5">LEVEL 5</a></p>
 <!-- ky-reader:end -->
 
 <a id="-2차--한중일-포켓몬-콘텐츠-비교"></a>
@@ -15,8 +14,6 @@
 <summary><strong>LEVEL 1 · Beginner — 목적과 동작부터</strong></summary>
 
 <a id="reading-level-1"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## LEVEL 1 - Beginner
 
@@ -44,12 +41,11 @@
 | <a id="layout18-table-1-row-4"></a> 분류 값 | 캠페인 목적 3 종·제안 4 종·내부자형/초대형·감성-1/0/1·행동 의도 O/X·토픽을 정리합니다.<br>선택 감성 모델이 로드 실패하면 사전 방식으로 바꾸고 유효한 수동 CSV 분류 값이 있으면 우선합니다. |
 | <a id="layout18-table-1-row-5"></a> 인증·실행 사본 차이 | 기본 2차는 YOUTUBE_API_KEY가 없으면 YouTube 수집을 건너뜁니다.<br>이전 Docker 이름 사본은 GOOGLE_API_KEY가 없으면 KeyError로 중단합니다.<br>Docker 이름이 컨테이너 환경 포함을 뜻하지 않습니다.pip/apt 설치·폰트 셀도 실행 전에 확인합니다. |
 
-
 <a id="semantic-statistics-level-1"></a>
 
 ### LEVEL 1 · 비율·검정·관계 분석을 구분하기
 
-같은 표에서도 **비율,나라 간 차이,두 값의 관계는 다른 질문**입니다.
+같은 표에서도 **비율, 나라 간 차이, 두 값의 관계는 다른 질문**입니다.
 
 공유 수 0은 미 제공 때문에 적힌 값일 수 있으니 실제 반응 0으로 해석하지 마세요. 구간은 비율의 불확실성을 나타내며 한 숫자로 모든 나라의 소비자를 설명하지 않습니다.
 
@@ -59,7 +55,6 @@
 | <a id="layout18-table-2-row-2"></a> 행동 의도와 범주 비교 | 95% Wilson 구간은 국가별 비율의 불확실성을 봅니다.<br>카이제곱은 범주 구성 차이,Cramér’s V는 그 관련 크기를 봅니다.<br>작은 기대 빈도 경고가 있으면 검정 해석을 함께 점검해야 합니다. |
 | <a id="layout18-table-2-row-3"></a> 분포와 국가 쌍 비교 | Kruskal–Wallis·ε² 는 국가 간 분포 비교와 효과 크기,Mann–Whitney U는 국가 쌍 비교,Bonferroni는 여러 비교를 한 데 따른 보정입니다. |
 | <a id="layout18-table-2-row-4"></a> 상관과 산출물 | Spearman은 게시물 참여율과 댓글 평균 감성의 관계를 살핍니다.<br>표 3개·PNG 그래프 10개가 현황·지표·검정 결과를 보여 줍니다.<br>관계가 있다는 사실이 캠페인의 인과 효과를 증명하지는 않습니다. |
-
 
 <a id="semantic-human-level-1"></a>
 
@@ -75,7 +70,6 @@
 | <a id="layout18-table-3-row-2"></a> 표본 상한과 human _* | 국가별 댓글 최대 50개, 게시물·홈페이지 각각 최대 14개를 뽑습니다.<br>후자 두 자료는 각각 3개국 최대 42개이며 확보 량에 따라 줄어듭니다.<br>사람이 human _*열을 채운 뒤 검수 지표를 계산합니다. |
 | <a id="layout18-table-3-row-3"></a> Cohen’s κ와 일치율 | κ는 우연 일치를 고려한 분류 일치 지표입니다.일부만 채운 파일에서는 κ의 유효쌍과 일치율 분모가 달라질 수 있으므로 실제 채운 표본과 분모를 확인합니다. |
 | <a id="layout18-table-3-row-4"></a> 폴더별 자료 역할 | data/는 수집 CSV·검수표본, 수집 결과/는 국가별 Excel 사본, 결과/분석 결과 _통합.xlsx는 통합 분석, 결과/figures/는 10 그래프,manual/은 수동 입력입니다.<br>자동 분류와 사람 정답을 구분해 읽습니다. |
-
 
 <a id="semantic-limitations-level-1"></a>
 
@@ -94,15 +88,12 @@
 
 [동일 수준 프로젝트 안내](../%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A81.md)
 
-
 </details>
 
 <details>
 <summary><strong>LEVEL 2 · Explorer — 구성과 연결 원리</strong></summary>
 
 <a id="reading-level-2"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## LEVEL 2 - Explorer
 
@@ -118,7 +109,7 @@
 
 ### LEVEL 2·2차수집과 자동 분류의 준비
 
-**수집 도구가 원문을 가져오고 분류가 이를 범주로 바꾸며 표·그래프가 국가별 차이를 보여 줍니다.**
+수집 도구가 원문을 가져오고 분류가 이를 범주로 바꾸며 표·그래프가 국가별 차이를 보여 줍니다.
 
 댓글 상한과 relevance는 어떤 의견이 들어오는지를 바꿉니다. 자동 모델과 사전 대체·수동 우선 규칙도 결과의 일부입니다.
 
@@ -129,7 +120,6 @@
 | <a id="layout18-table-10-row-3"></a> 기간·표본 상한 | 기본 국가 순서는 한국·중국·일본, 시작2026-01-01, 종료 None은 실행 당시 날짜입니다.<br>채널당 영상 최대 100, 영상 당 댓글 최대 30,relevance 정렬이 수집 표본을 제한합니다. |
 | <a id="layout18-table-10-row-4"></a> 분류 값 | 캠페인 목적 3 종·제안 4 종·내부자형/초대형·감성-1/0/1·행동 의도 O/X·토픽을 정리합니다.<br>선택 감성 모델이 로드 실패하면 사전 방식으로 바꾸고 유효한 수동 CSV 분류 값이 있으면 우선합니다. |
 | <a id="layout18-table-10-row-5"></a> 인증·실행 사본 차이 | 기본 2차는 YOUTUBE_API_KEY가 없으면 YouTube 수집을 건너뜁니다.<br>이전 Docker 이름 사본은 GOOGLE_API_KEY가 없으면 KeyError로 중단합니다.<br>Docker 이름이 컨테이너 환경 포함을 뜻하지 않습니다.pip/apt 설치·폰트 셀도 실행 전에 확인합니다. |
-
 
 <a id="semantic-statistics-level-2"></a>
 
@@ -146,12 +136,11 @@ Wilson은 비율 추정,Cramér’s V/ε² 는 효과 크기,Bonferroni 는 비�
 | <a id="layout18-table-11-row-3"></a> 분포와 국가 쌍 비교 | Kruskal–Wallis·ε² 는 국가 간 분포 비교와 효과 크기,Mann–Whitney U는 국가 쌍 비교,Bonferroni는 여러 비교를 한 데 따른 보정입니다. |
 | <a id="layout18-table-11-row-4"></a> 상관과 산출물 | Spearman은 게시물 참여율과 댓글 평균 감성의 관계를 살핍니다.<br>표 3개·PNG 그래프 10개가 현황·지표·검정 결과를 보여 줍니다.<br>관계가 있다는 사실이 캠페인의 인과 효과를 증명하지는 않습니다. |
 
-
 <a id="semantic-human-level-2"></a>
 
 ### LEVEL 2 · 사람 검수와 저장 결과의 의미
 
-**수집 자료 →자동 범주 →검수표본 →사람 라벨 →κ/일치율의 순서입니다. 5585개 댓글이 있다고 모두 사람이 확인한 것은 아닙니다.**
+수집 자료 →자동 범주 →검수표본 →사람 라벨 →κ/일치율의 순서입니다. 5585개 댓글이 있다고 모두 사람이 확인한 것은 아닙니다.
 
 검수 지표는 입력 규모보다 실제 서로 비교 가능한 라벨쌍에 의해 결정됩니다.
 
@@ -162,12 +151,11 @@ Wilson은 비율 추정,Cramér’s V/ε² 는 효과 크기,Bonferroni 는 비�
 | <a id="layout18-table-12-row-3"></a> Cohen’s κ와 일치율 | κ는 우연 일치를 고려한 분류 일치 지표입니다.일부만 채운 파일에서는 κ의 유효쌍과 일치율 분모가 달라질 수 있으므로 실제 채운 표본과 분모를 확인합니다. |
 | <a id="layout18-table-12-row-4"></a> 폴더별 자료 역할 | data/는 수집 CSV·검수표본, 수집 결과/는 국가별 Excel 사본, 결과/분석 결과 _통합.xlsx는 통합 분석, 결과/figures/는 10 그래프,manual/은 수동 입력입니다.<br>자동 분류와 사람 정답을 구분해 읽습니다. |
 
-
 <a id="semantic-limitations-level-2"></a>
 
 ### LEVEL 2 · 재실행·수집 실패와 해석의 한계
 
-**기간 필터·인기 정렬·접근 실패·URL 변환은 모두 모이는 자료에 영향을 줍니다.**
+기간 필터·인기 정렬·접근 실패·URL 변환은 모두 모이는 자료에 영향을 줍니다.
 
 한 단계의 누락이 뒤의 국가 비교로 이어질 수 있습니다. 표와 그래프는 확보된 표본의 분석이며 전체 여론이나 인과 효과를 설명하지 않습니다.
 
@@ -180,15 +168,12 @@ Wilson은 비율 추정,Cramér’s V/ε² 는 효과 크기,Bonferroni 는 비�
 
 [동일 수준 프로젝트 안내](../%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A82.md)
 
-
 </details>
 
 <details>
 <summary><strong>LEVEL 3 · Practitioner — 준비·실행·결과 확인</strong></summary>
 
 <a id="reading-level-3"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## LEVEL 3 - Practitioner
 
@@ -216,12 +201,11 @@ Wilson은 비율 추정,Cramér’s V/ε² 는 효과 크기,Bonferroni 는 비�
 | <a id="layout18-table-19-row-4"></a> 분류 값 | 캠페인 목적 3 종·제안 4 종·내부자형/초대형·감성-1/0/1·행동 의도 O/X·토픽을 정리합니다.<br>선택 감성 모델이 로드 실패하면 사전 방식으로 바꾸고 유효한 수동 CSV 분류 값이 있으면 우선합니다. |
 | <a id="layout18-table-19-row-5"></a> 인증·실행 사본 차이 | 기본 2차는 YOUTUBE_API_KEY가 없으면 YouTube 수집을 건너뜁니다.<br>이전 Docker 이름 사본은 GOOGLE_API_KEY가 없으면 KeyError로 중단합니다.<br>Docker 이름이 컨테이너 환경 포함을 뜻하지 않습니다.pip/apt 설치·폰트 셀도 실행 전에 확인합니다. |
 
-
 <a id="semantic-statistics-level-3"></a>
 
 ### LEVEL 3 · 비율·검정·관계 분석을 구분하기
 
-**조회 수 0/결 측 제외와 공유 미 제공 0 처리를 확인한 뒤 각 표의 유효 건수를 확인하세요.**
+조회 수 0/결 측 제외와 공유 미 제공 0 처리를 확인한 뒤 각 표의 유효 건수를 확인하세요.
 
 카이제곱 경고·국가 쌍 보 정·Wilson 구간을 결과와 함께 읽습니다. 이미 생성된 Excel·PNG를 확인하는 것과 새 수집·분석 실행은 구분합니다.
 
@@ -232,12 +216,11 @@ Wilson은 비율 추정,Cramér’s V/ε² 는 효과 크기,Bonferroni 는 비�
 | <a id="layout18-table-20-row-3"></a> 분포와 국가 쌍 비교 | Kruskal–Wallis·ε² 는 국가 간 분포 비교와 효과 크기,Mann–Whitney U는 국가 쌍 비교,Bonferroni는 여러 비교를 한 데 따른 보정입니다. |
 | <a id="layout18-table-20-row-4"></a> 상관과 산출물 | Spearman은 게시물 참여율과 댓글 평균 감성의 관계를 살핍니다.<br>표 3개·PNG 그래프 10개가 현황·지표·검정 결과를 보여 줍니다.<br>관계가 있다는 사실이 캠페인의 인과 효과를 증명하지는 않습니다. |
 
-
 <a id="semantic-human-level-3"></a>
 
 ### LEVEL 3 · 사람 검수와 저장 결과의 의미
 
-**data의 원자료와 검수 파일을 구분하고 human 열의 채움 상태를 확인하세요.**
+data의 원자료와 검수 파일을 구분하고 human 열의 채움 상태를 확인하세요.
 
 국가별 표본 상한과 확보 량을 기록한 뒤 κ 유효쌍·일치율 분모를 대조합니다. 재실행 전에 사람이 채운 파일을 별도로 보관해야 합니다.
 
@@ -247,7 +230,6 @@ Wilson은 비율 추정,Cramér’s V/ε² 는 효과 크기,Bonferroni 는 비�
 | <a id="layout18-table-21-row-2"></a> 표본 상한과 human _* | 국가별 댓글 최대 50개, 게시물·홈페이지 각각 최대 14개를 뽑습니다.<br>후자 두 자료는 각각 3개국 최대 42개이며 확보 량에 따라 줄어듭니다.<br>사람이 human _*열을 채운 뒤 검수 지표를 계산합니다. |
 | <a id="layout18-table-21-row-3"></a> Cohen’s κ와 일치율 | κ는 우연 일치를 고려한 분류 일치 지표입니다.일부만 채운 파일에서는 κ의 유효쌍과 일치율 분모가 달라질 수 있으므로 실제 채운 표본과 분모를 확인합니다. |
 | <a id="layout18-table-21-row-4"></a> 폴더별 자료 역할 | data/는 수집 CSV·검수표본, 수집 결과/는 국가별 Excel 사본, 결과/분석 결과 _통합.xlsx는 통합 분석, 결과/figures/는 10 그래프,manual/은 수동 입력입니다.<br>자동 분류와 사람 정답을 구분해 읽습니다. |
-
 
 <a id="semantic-limitations-level-3"></a>
 
@@ -266,15 +248,12 @@ Wilson은 비율 추정,Cramér’s V/ε² 는 효과 크기,Bonferroni 는 비�
 
 [동일 수준 프로젝트 안내](../%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A83.md)
 
-
 </details>
 
 <details>
 <summary><strong>LEVEL 4 · Advanced — 구현·설계·실패 처리</strong></summary>
 
 <a id="reading-level-4"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## LEVEL 4 - Advanced
 
@@ -302,12 +281,11 @@ Wilson은 비율 추정,Cramér’s V/ε² 는 효과 크기,Bonferroni 는 비�
 | <a id="layout18-table-28-row-4"></a> 분류 값 | 캠페인 목적 3 종·제안 4 종·내부자형/초대형·감성-1/0/1·행동 의도 O/X·토픽을 정리합니다.<br>선택 감성 모델이 로드 실패하면 사전 방식으로 바꾸고 유효한 수동 CSV 분류 값이 있으면 우선합니다. |
 | <a id="layout18-table-28-row-5"></a> 인증·실행 사본 차이 | 기본 2차는 YOUTUBE_API_KEY가 없으면 YouTube 수집을 건너뜁니다.<br>이전 Docker 이름 사본은 GOOGLE_API_KEY가 없으면 KeyError로 중단합니다.<br>Docker 이름이 컨테이너 환경 포함을 뜻하지 않습니다.pip/apt 설치·폰트 셀도 실행 전에 확인합니다. |
 
-
 <a id="semantic-statistics-level-4"></a>
 
 ### LEVEL 4 · 비율·검정·관계 분석을 구분하기
 
-**분모 결 측 처리와 플랫폼별 누락 값의 0 기록은 참여율 비교에 영향을 줍니다.**
+분모 결 측 처리와 플랫폼별 누락 값의 0 기록은 참여율 비교에 영향을 줍니다.
 
 범주/순위 분포/상관은 다른 분석 단위이므로 동일한 효과로 합치지 않습니다. 여러 국가 쌍 검 정의 보정과 작은 기대 빈도 경고를 유지해야 합니다.
 
@@ -317,7 +295,6 @@ Wilson은 비율 추정,Cramér’s V/ε² 는 효과 크기,Bonferroni 는 비�
 | <a id="layout18-table-29-row-2"></a> 행동 의도와 범주 비교 | 95% Wilson 구간은 국가별 비율의 불확실성을 봅니다.<br>카이제곱은 범주 구성 차이,Cramér’s V는 그 관련 크기를 봅니다.<br>작은 기대 빈도 경고가 있으면 검정 해석을 함께 점검해야 합니다. |
 | <a id="layout18-table-29-row-3"></a> 분포와 국가 쌍 비교 | Kruskal–Wallis·ε² 는 국가 간 분포 비교와 효과 크기,Mann–Whitney U는 국가 쌍 비교,Bonferroni는 여러 비교를 한 데 따른 보정입니다. |
 | <a id="layout18-table-29-row-4"></a> 상관과 산출물 | Spearman은 게시물 참여율과 댓글 평균 감성의 관계를 살핍니다.<br>표 3개·PNG 그래프 10개가 현황·지표·검정 결과를 보여 줍니다.<br>관계가 있다는 사실이 캠페인의 인과 효과를 증명하지는 않습니다. |
-
 
 <a id="semantic-human-level-4"></a>
 
@@ -332,12 +309,11 @@ Wilson은 비율 추정,Cramér’s V/ε² 는 효과 크기,Bonferroni 는 비�
 | <a id="layout18-table-30-row-3"></a> Cohen’s κ와 일치율 | κ는 우연 일치를 고려한 분류 일치 지표입니다.일부만 채운 파일에서는 κ의 유효쌍과 일치율 분모가 달라질 수 있으므로 실제 채운 표본과 분모를 확인합니다. |
 | <a id="layout18-table-30-row-4"></a> 폴더별 자료 역할 | data/는 수집 CSV·검수표본, 수집 결과/는 국가별 Excel 사본, 결과/분석 결과 _통합.xlsx는 통합 분석, 결과/figures/는 10 그래프,manual/은 수동 입력입니다.<br>자동 분류와 사람 정답을 구분해 읽습니다. |
 
-
 <a id="semantic-limitations-level-4"></a>
 
 ### LEVEL 4 · 재실행·수집 실패와 해석의 한계
 
-**수집 단계의 조건 차이를 분석 단계에서 자동 보정한 것으로 취급할 수 없습니다.**
+수집 단계의 조건 차이를 분석 단계에서 자동 보정한 것으로 취급할 수 없습니다.
 
 홈페이지와 SNS의 기간 차이, 실패 허용 robots 정책, 식별자 소문자화는 별도 검토 대상입니다. 고정 출력 명은 사람 검수 이력을 손실시킬 수 있습니다.
 
@@ -350,15 +326,12 @@ Wilson은 비율 추정,Cramér’s V/ε² 는 효과 크기,Bonferroni 는 비�
 
 [동일 수준 프로젝트 안내](../%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A84.md)
 
-
 </details>
 
 <details>
 <summary><strong>LEVEL 5 · Expert — 근거·프로토콜·한계 검토</strong></summary>
 
 <a id="reading-level-5"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## LEVEL 5 - Expert
 
@@ -376,12 +349,11 @@ Wilson은 비율 추정,Cramér’s V/ε² 는 효과 크기,Bonferroni 는 비�
 | <a id="layout18-table-37-row-4"></a> 분류 값 | 캠페인 목적 3 종·제안 4 종·내부자형/초대형·감성-1/0/1·행동 의도 O/X·토픽을 정리합니다.<br>선택 감성 모델이 로드 실패하면 사전 방식으로 바꾸고 유효한 수동 CSV 분류 값이 있으면 우선합니다. |
 | <a id="layout18-table-37-row-5"></a> 인증·실행 사본 차이 | 기본 2차는 YOUTUBE_API_KEY가 없으면 YouTube 수집을 건너뜁니다.<br>이전 Docker 이름 사본은 GOOGLE_API_KEY가 없으면 KeyError로 중단합니다.<br>Docker 이름이 컨테이너 환경 포함을 뜻하지 않습니다.pip/apt 설치·폰트 셀도 실행 전에 확인합니다. |
 
-
 <a id="semantic-statistics-level-5"></a>
 
 ### LEVEL 5 · 비율·검정·관계 분석을 구분하기
 
-**분모·제외규칙·미제공값 코드·비율 구간·효과크기·다중 비교 보정과 원자료의 비확률 표 집을 함께 검토합니다.**
+분모·제외규칙·미제공값 코드·비율 구간·효과크기·다중 비교 보정과 원자료의 비확률 표 집을 함께 검토합니다.
 
 Spearman 관계나 유의성만으로 국가 전체 여론·캠페인 인과 효과를 주장할 수 없으며 원문에 없는 검정 공 식/성과를 만들지 않습니다.
 
@@ -391,7 +363,6 @@ Spearman 관계나 유의성만으로 국가 전체 여론·캠페인 인과 효
 | <a id="layout18-table-38-row-2"></a> 행동 의도와 범주 비교 | 95% Wilson 구간은 국가별 비율의 불확실성을 봅니다.<br>카이제곱은 범주 구성 차이,Cramér’s V는 그 관련 크기를 봅니다.<br>작은 기대 빈도 경고가 있으면 검정 해석을 함께 점검해야 합니다. |
 | <a id="layout18-table-38-row-3"></a> 분포와 국가 쌍 비교 | Kruskal–Wallis·ε² 는 국가 간 분포 비교와 효과 크기,Mann–Whitney U는 국가 쌍 비교,Bonferroni는 여러 비교를 한 데 따른 보정입니다. |
 | <a id="layout18-table-38-row-4"></a> 상관과 산출물 | Spearman은 게시물 참여율과 댓글 평균 감성의 관계를 살핍니다.<br>표 3개·PNG 그래프 10개가 현황·지표·검정 결과를 보여 줍니다.<br>관계가 있다는 사실이 캠페인의 인과 효과를 증명하지는 않습니다. |
-
 
 <a id="semantic-human-level-5"></a>
 
@@ -406,12 +377,11 @@ Spearman 관계나 유의성만으로 국가 전체 여론·캠페인 인과 효
 | <a id="layout18-table-39-row-3"></a> Cohen’s κ와 일치율 | κ는 우연 일치를 고려한 분류 일치 지표입니다.일부만 채운 파일에서는 κ의 유효쌍과 일치율 분모가 달라질 수 있으므로 실제 채운 표본과 분모를 확인합니다. |
 | <a id="layout18-table-39-row-4"></a> 폴더별 자료 역할 | data/는 수집 CSV·검수표본, 수집 결과/는 국가별 Excel 사본, 결과/분석 결과 _통합.xlsx는 통합 분석, 결과/figures/는 10 그래프,manual/은 수동 입력입니다.<br>자동 분류와 사람 정답을 구분해 읽습니다. |
 
-
 <a id="semantic-limitations-level-5"></a>
 
 ### LEVEL 5 · 재실행·수집 실패와 해석의 한계
 
-**비확률 표 집·플랫폼별 기간/미제공값·접근 정책·식별자 변환·재작성·분류 대체를 재현 한계로 보존합니다.**
+비확률 표 집·플랫폼별 기간/미제공값·접근 정책·식별자 변환·재작성·분류 대체를 재현 한계로 보존합니다.
 
 기본 사본과 이전 사본의 인증 차이를 기록하고 저장 행수나 통계 유의성을 국민 전체 대표성으로 확대하지 않습니다.
 
@@ -436,8 +406,6 @@ Spearman 관계나 유의성만으로 국가 전체 여론·캠페인 인과 효
 
 <a id="-이-단계에서-하는-일"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 연구 목적
 
 **노트북은 입력 Excel을 읽고 결과 사본을 작성합니다.**
@@ -448,8 +416,6 @@ Spearman 관계나 유의성만으로 국가 전체 여론·캠페인 인과 효
 
 <a id="-주요-기능과-처리-방식"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 방법과 구현
 
 | 구성 | 실제 역할 |
@@ -459,12 +425,9 @@ Spearman 관계나 유의성만으로 국가 전체 여론·캠페인 인과 효
 | <a id="layout18-table-41-row-3"></a> 시트와 분석 | CSV·Excel 사본, 국가별 그래프와 카이제곱·Kruskal–Wallis·상관 분석을 구성합니다. |
 | <a id="layout18-table-41-row-4"></a> 사람 검수 | human 열을 채울 표본을 만들고 Cohen κ·일치율을 계산하는 함수를 제공합니다. |
 
-
 <a name="flow"></a>
 
 <a id="-입력--처리--출력"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 입력·처리·출력
 
@@ -477,8 +440,6 @@ Spearman 관계나 유의성만으로 국가 전체 여론·캠페인 인과 효
 <a name="files"></a>
 
 <a id="-파일과-핵심-처리"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 파일별 역할
 
@@ -501,12 +462,9 @@ Spearman 관계나 유의성만으로 국가 전체 여론·캠페인 인과 효
 | <a id="layout18-table-44-row-1"></a> [2차/포켓몬 30주년_올인원.ipynb](../../2%EC%B0%A8/%ED%8F%AC%EC%BC%93%EB%AA%AC30%EC%A3%BC%EB%85%84_%EC%98%AC%EC%9D%B8%EC%9B%90.ipynb) | 셀 4: `_kw` · `_count` · `classify_purpose` · `classify_proposals` · `classify_msg_type` · `classify_intent` · `classify_topics` · `_load_sent_model`<br>셀 6: `nfc` · `find_file` · `norm_platform` · `read_channels` · `read_homepage_urls`<br>셀 9: `yt_get` · `yt_uploads_playlist` · `yt_collect_videos` · `yt_collect_comments` · `collect_youtube`<br>셀 11: `collect_bilibili`<br>셀 13: `robots_ok` · `fetch_html` · `_date_in` · `parse_blocks` · `collect_homepage`<br>셀 15: `manual_name` · `make_manual_templates` · `norm_url` · `load_manual`<br>셀 17: `parse_count` |
 | <a id="layout18-table-44-row-2"></a> [2차/포켓몬 30주년_올인원_이전도커버전.ipynb](../../2%EC%B0%A8/%ED%8F%AC%EC%BC%93%EB%AA%AC30%EC%A3%BC%EB%85%84_%EC%98%AC%EC%9D%B8%EC%9B%90_%EC%9D%B4%EC%A0%84%EB%8F%84%EC%BB%A4%EB%B2%84%EC%A0%84.ipynb) | 셀 4: `_kw` · `_count` · `classify_purpose` · `classify_proposals` · `classify_msg_type` · `classify_intent` · `classify_topics` · `_load_sent_model`<br>셀 6: `nfc` · `find_file` · `norm_platform` · `read_channels` · `read_homepage_urls`<br>셀 9: `yt_get` · `yt_uploads_playlist` · `yt_collect_videos` · `yt_collect_comments` · `collect_youtube`<br>셀 11: `collect_bilibili`<br>셀 13: `robots_ok` · `fetch_html` · `_date_in` · `parse_blocks` · `collect_homepage`<br>셀 15: `manual_name` · `make_manual_templates` · `norm_url` · `load_manual`<br>셀 17: `parse_count` |
 
-
 <a name="setup"></a>
 
 <a id="️-환경과-설정"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 실행 환경과 설정
 
@@ -522,8 +480,6 @@ Spearman 관계나 유의성만으로 국가 전체 여론·캠페인 인과 효
 
 <a id="-준비와-사용-순서"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 실행 순서
 
 1.
@@ -537,8 +493,6 @@ Spearman 관계나 유의성만으로 국가 전체 여론·캠페인 인과 효
 <a name="results"></a>
 
 <a id="-결과를-읽는-방법"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 결과와 해석
 
@@ -558,8 +512,6 @@ Spearman 관계나 유의성만으로 국가 전체 여론·캠페인 인과 효
 
 <a id="️-알려진-제약과-확인-지점"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 제약과 확인 사항
 
 | 상황 | 확인할 내용 |
@@ -569,12 +521,9 @@ Spearman 관계나 유의성만으로 국가 전체 여론·캠페인 인과 효
 | <a id="layout18-table-47-row-3"></a> 분류 대체 | 감성 모델 로드 실패 시 사전 방식으로 전환하고 수동 분류값이 있으면 우선합니다. |
 | <a id="layout18-table-47-row-4"></a> 재실행 | 같은 이름의 CSV·Excel·검수 표본을 다시 쓰므로 사람이 채운 파일은 별도 보관합니다. |
 
-
 <a name="changes"></a>
 
 <a id="-이전-단계와의-변화"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 직전 단계와 비교
 
@@ -642,15 +591,12 @@ Spearman 관계나 유의성만으로 국가 전체 여론·캠페인 인과 효
 | <a id="layout18-table-48-row-49"></a> 추가 | `한국 공식 SNS 게시물 및 정량 반응 분석용 시트.xlsx` |
 | <a id="layout18-table-48-row-50"></a> 이전에만 존재 | `brand_nps_auto_pipeline_v2.ipynb` |
 
-
 </details>
 
 ---
 
 [프로젝트](../../README.md) · [전체 차수](../REVISION_INDEX.md) · [자료 폴더](../../2%EC%B0%A8) · [1차](step-1.md)
 
-
 <a id="layout18-table-14-row-1"></a><a id="layout18-table-14-row-2"></a><a id="layout18-table-14-row-3"></a><a id="layout18-table-14-row-4"></a><a id="layout18-table-18-row-1"></a><a id="layout18-table-18-row-2"></a><a id="layout18-table-18-row-3"></a><a id="layout18-table-18-row-4"></a><a id="layout18-table-23-row-1"></a><a id="layout18-table-23-row-2"></a><a id="layout18-table-23-row-3"></a><a id="layout18-table-23-row-4"></a><a id="layout18-table-27-row-1"></a><a id="layout18-table-27-row-2"></a><a id="layout18-table-27-row-3"></a><a id="layout18-table-27-row-4"></a><a id="layout18-table-32-row-1"></a><a id="layout18-table-32-row-2"></a><a id="layout18-table-32-row-3"></a><a id="layout18-table-32-row-4"></a><a id="layout18-table-36-row-1"></a><a id="layout18-table-36-row-2"></a><a id="layout18-table-36-row-3"></a><a id="layout18-table-36-row-4"></a><a id="layout18-table-5-row-1"></a><a id="layout18-table-5-row-2"></a><a id="layout18-table-5-row-3"></a><a id="layout18-table-5-row-4"></a><a id="layout18-table-9-row-1"></a><a id="layout18-table-9-row-2"></a><a id="layout18-table-9-row-3"></a><a id="layout18-table-9-row-4"></a>
 
 </details>
-

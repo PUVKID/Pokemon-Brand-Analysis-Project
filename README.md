@@ -1,17 +1,13 @@
 <!-- ky-reader:start -->
-<p align="center"><img src="assets/ky/mark.svg" alt="" width="54"/></p>
 <a name="pokémon-brand-analysis-project"></a>
-<h1 align="center" id="project-title">Pokémon Brand Analysis Project</h1>
-<p align="center">리뷰와 콘텐츠를 분류해 감성 분포를 살펴봅니다.</p>
-<p align="center"><a href="README.md">한국어</a> &nbsp; · &nbsp; <a href="en/README.md">English</a> &nbsp; · &nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=ko#project=Pokemon-Brand-Analysis-Project"><strong>웹에서 보기 ↗</strong></a></p>
-<p align="center"><a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A81.md"><img src="assets/ky/l1.svg" alt="Level 1 · Beginner" width="16%"/></a> <a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A82.md"><img src="assets/ky/l2.svg" alt="Level 2 · Explorer" width="16%"/></a> <a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A83.md"><img src="assets/ky/l3.svg" alt="Level 3 · Practitioner" width="16%"/></a> <a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A84.md"><img src="assets/ky/l4.svg" alt="Level 4 · Advanced" width="16%"/></a> <a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md"><img src="assets/ky/l5.svg" alt="Level 5 · Expert" width="16%"/></a></p>
-<p align="center"><img src="assets/ky/rule.svg" alt="" width="560"/></p>
+<p><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/ky/mark-static.svg"><img src="assets/ky/mark.svg" width="34" alt="" /></picture></p>
+<h1 id="project-title">Pokémon Brand Analysis Project</h1>
+<p>리뷰와 콘텐츠를 분류해 감성 분포를 살펴봅니다.</p>
+<p><a href="README.md">한국어</a> &nbsp;·&nbsp; <a href="en/README.md">English</a> &nbsp;·&nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=ko#project=Pokemon-Brand-Analysis-Project">웹에서 보기 ↗</a></p>
+<p><a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A81.md">LEVEL 1 · Beginner</a> &nbsp;·&nbsp; <a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A82.md">LEVEL 2 · Explorer</a> &nbsp;·&nbsp; <a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A83.md">LEVEL 3 · Practitioner</a> &nbsp;·&nbsp; <a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A84.md">LEVEL 4 · Advanced</a> &nbsp;·&nbsp; <a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md">LEVEL 5 · Expert</a></p>
 <!-- ky-reader:end -->
 
 <a id="-pokémon-brand-analysis-project"></a>
-
-
-
 
 포켓몬 관련 리뷰와 콘텐츠를 분류하고 감성 분석 결과를 시각화합니다.
 
@@ -40,8 +36,6 @@
 
 <a id="-주요-개발-내용"></a>
 
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 구현 요약
 
 한·중·일 포켓몬 채널의 목적·메시지·감성·행동의도·토픽을 비교합니다.
@@ -60,8 +54,6 @@
 
 <a id="-입력처리출력"></a>
 
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 입력·처리·출력
 
 | 구분 | 내용 |
@@ -75,8 +67,6 @@
 
 <a id="️-차수별-프로젝트-안내"></a>
 
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 전체 차수
 
 | 차수·단계 | 주요 내용 | 자료 · 직전 비교 |
@@ -84,12 +74,9 @@
 | <a id="layout18-table-3-row-1"></a> [1차](docs/revisions/step-1.md) | 브랜드 리뷰를 수집하고 별점 또는 감성 점수로 추천·중립·비추천 비율을 계산하는 선행 분석 노트북입니다.<br>식품 브랜드 리뷰를 입력으로 사용한 실험 흐름을 담았습니다. | [폴더](1%EC%B0%A8)<br>[전체 비교](docs/revisions/step-1.patch) |
 | <a id="layout18-table-3-row-2"></a> [2차](docs/revisions/step-2.md) | 한국·중국·일본의 홈페이지·SNS·댓글을 수집하거나 수동 CSV로 보완하고 목적·메시지·감성·행동 의도·토픽을 비교하는 분석 단계입니다. | [폴더](2%EC%B0%A8)<br>[전체 비교](docs/revisions/step-2.patch) |
 
-
 <a name="introduction"></a>
 
 <a id="-프로젝트-소개"></a>
-
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 연구 방법
 
@@ -120,8 +107,6 @@ flowchart LR
 
 <a id="-저장소-구성"></a>
 
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 저장소 구성
 
 ```text
@@ -144,11 +129,9 @@ flowchart LR
 
 <a id="-주요-기술"></a>
 
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 주요 기술
 
-**requests·BeautifulSoup으로 웹 자료를 읽고 pandas로 표를 구성합니다. openpyxl은 Excel 사본 작성, Matplotlib은 그래프를 담당합니다.**
+requests·BeautifulSoup으로 웹 자료를 읽고 pandas로 표를 구성합니다. openpyxl은 Excel 사본 작성, Matplotlib은 그래프를 담당합니다.
 
 선택적 기능으로 yt-dlp, 다국어 감성 모델, Playwright를 사용하는 경로가 있습니다.
 
@@ -182,8 +165,6 @@ LLM 경로는 모든 리뷰 본문을 외부 API에 보내고, 재시도·배치
 
 <a id="-빠른-시작"></a>
 
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 빠른 시작
 
 ```powershell
@@ -205,8 +186,6 @@ python -m jupyter lab "2차/포켓몬30주년_올인원.ipynb"
 <a name="data-settings"></a>
 
 <a id="-데이터-구성과-분석-설정"></a>
-
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 데이터 구성과 분석 설정
 
@@ -255,8 +234,6 @@ python -m jupyter lab "2차/포켓몬30주년_올인원.ipynb"
 
 <a id="️-문제-해결"></a>
 
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 문제 해결
 
 | 증상 | 확인할 내용 |
@@ -274,8 +251,6 @@ python -m jupyter lab "2차/포켓몬30주년_올인원.ipynb"
 
 <a id="-원문-수집분석-자료"></a>
 
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 원문 수집·분석 자료
 
 | 자료 | 바로 보기 |
@@ -290,8 +265,6 @@ python -m jupyter lab "2차/포켓몬30주년_올인원.ipynb"
 <a name="research-details"></a>
 
 <a id="-연구구현의-세부-흐름"></a>
-
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 차수별 방법과 조건
 
@@ -351,7 +324,6 @@ LLM 경로는 리뷰 본문을 외부 API로 보내며, 재시도·배치 분할
 | <a id="layout18-table-12-row-3"></a> 시트와 분석 | CSV·Excel 사본, 국가별 그래프와 카이제곱·Kruskal–Wallis·상관 분석을 구성합니다. |
 | <a id="layout18-table-12-row-4"></a> 사람 검수 | human 열을 채울 표본을 만들고 Cohen κ·일치율을 계산하는 함수를 제공합니다. |
 
-
 | 입력·실행 조건 | 내용 |
 | :---: | :--- |
 | **기간** | START_DATE=2026-01-01·END_DATE=None |
@@ -378,7 +350,6 @@ LLM 경로는 리뷰 본문을 외부 API로 보내며, 재시도·배치 분할
 | <a id="layout18-table-15-row-2"></a> 수집·정규화 | 홈페이지 기간 필터·robots 조회 실패 허용·URL 소문자화가 자료 연결과 표본에 영향을 줍니다. |
 | <a id="layout18-table-15-row-3"></a> 분류 대체 | 감성 모델 로드 실패 시 사전 방식으로 전환하고 수동 분류값이 있으면 우선합니다. |
 | <a id="layout18-table-15-row-4"></a> 재실행 | 같은 이름의 CSV·Excel·검수 표본을 다시 쓰므로 사람이 채운 파일은 별도 보관합니다. |
-
 
 [파일 구성·핵심 정의·사용 순서](docs/revisions/step-2.md) · [이 단계 전체 비교](docs/revisions/step-2.patch)
 

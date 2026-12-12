@@ -1,17 +1,13 @@
 <!-- ky-reader:start -->
-<p align="center"><img src="../assets/ky/mark.svg" alt="" width="54"/></p>
 <a name="pokémon-brand-analysis-project"></a>
-<h1 align="center" id="project-title">Pokémon Brand Analysis Project</h1>
-<p align="center">Classify reviews and content and explore sentiment distributions.</p>
-<p align="center"><a href="../README.md">한국어</a> &nbsp; · &nbsp; <a href="README.md">English</a> &nbsp; · &nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=en#project=Pokemon-Brand-Analysis-Project"><strong>Open explorer ↗</strong></a></p>
-<p align="center"><a href="docs/levels/level1.md"><img src="../assets/ky/l1.svg" alt="Level 1 · Beginner" width="16%"/></a> <a href="docs/levels/level2.md"><img src="../assets/ky/l2.svg" alt="Level 2 · Explorer" width="16%"/></a> <a href="docs/levels/level3.md"><img src="../assets/ky/l3.svg" alt="Level 3 · Practitioner" width="16%"/></a> <a href="docs/levels/level4.md"><img src="../assets/ky/l4.svg" alt="Level 4 · Advanced" width="16%"/></a> <a href="docs/levels/level5.md"><img src="../assets/ky/l5.svg" alt="Level 5 · Expert" width="16%"/></a></p>
-<p align="center"><img src="../assets/ky/rule.svg" alt="" width="560"/></p>
+<p><picture><source media="(prefers-reduced-motion: reduce)" srcset="../assets/ky/mark-static.svg"><img src="../assets/ky/mark.svg" width="34" alt="" /></picture></p>
+<h1 id="project-title">Pokémon Brand Analysis Project</h1>
+<p>Classify reviews and content and explore sentiment distributions.</p>
+<p><a href="../README.md">한국어</a> &nbsp;·&nbsp; <a href="README.md">English</a> &nbsp;·&nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=en#project=Pokemon-Brand-Analysis-Project">Open explorer ↗</a></p>
+<p><a href="docs/levels/level1.md">LEVEL 1 · Beginner</a> &nbsp;·&nbsp; <a href="docs/levels/level2.md">LEVEL 2 · Explorer</a> &nbsp;·&nbsp; <a href="docs/levels/level3.md">LEVEL 3 · Practitioner</a> &nbsp;·&nbsp; <a href="docs/levels/level4.md">LEVEL 4 · Advanced</a> &nbsp;·&nbsp; <a href="docs/levels/level5.md">LEVEL 5 · Expert</a></p>
 <!-- ky-reader:end -->
 
 <a id="-pokémon-brand-analysis-project"></a>
-
-
-
 
 This project classifies Pokémon-related reviews and content and visualizes sentiment-analysis results.
 
@@ -40,8 +36,6 @@ Field: Natural language processing › Sentiment and content classification › 
 
 <a id="-주요-개발-내용"></a>
 
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## Implementation overview
 
 The analysis compares purpose, messages, sentiment, behavioral intent, and topics across Pokémon channels in Korea, China, and Japan.
@@ -62,8 +56,6 @@ Revision 2 organizes collection and classification.
 
 <a id="-입력처리출력"></a>
 
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## Input, processing, and output
 
 | Component | Description |
@@ -77,8 +69,6 @@ Revision 2 organizes collection and classification.
 
 <a id="️-차수별-프로젝트-안내"></a>
 
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## All revisions
 
 | Revision or stage | Main content | Materials and comparison with the previous version |
@@ -86,12 +76,9 @@ Revision 2 organizes collection and classification.
 | <a id="layout18-table-3-row-1"></a> [Revision 1 (Korean source)](../docs/revisions/step-1.md) | A preceding analysis notebook that collects brand reviews and calculates promoter, neutral, and detractor proportions from ratings or sentiment scores.<br>Its experimental workflow used food-brand reviews as input. | [Folder](../1%EC%B0%A8)<br>[Full comparison](../docs/revisions/step-1.patch) |
 | <a id="layout18-table-3-row-2"></a> [Revision 2 (Korean source)](../docs/revisions/step-2.md) | An analysis stage that collects homepages, social-media posts, and comments from Korea, China, and Japan, or supplements them with manual CSV data, then compares purpose, messages, sentiment, behavioral intent, and topics. | [Folder](../2%EC%B0%A8)<br>[Full comparison](../docs/revisions/step-2.patch) |
 
-
 <a name="introduction"></a>
 
 <a id="-프로젝트-소개"></a>
-
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## Research method
 
@@ -124,8 +111,6 @@ flowchart LR
 
 <a id="-저장소-구성"></a>
 
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## Repository structure
 
 ```text
@@ -148,11 +133,9 @@ flowchart LR
 
 <a id="-주요-기술"></a>
 
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## Main technologies
 
-**requests and BeautifulSoup read web materials, and pandas organizes tables. openpyxl writes Excel copies, while Matplotlib produces graphs.**
+requests and BeautifulSoup read web materials, and pandas organizes tables. openpyxl writes Excel copies, while Matplotlib produces graphs.
 
 Optional workflows use yt-dlp, a multilingual sentiment model, and Playwright.
 
@@ -164,7 +147,7 @@ Model/dictionary outputs are not equated with human-reviewed ground truth; revie
 
 ### Actual analysis methods by revision
 
-**Revision 1 is a preceding experiment using food-brand reviews.**
+Revision 1 is a preceding experiment using food-brand reviews.
 
 Actual ratings take priority when available; otherwise, keywords or the optional Gemini API estimate scores from 1~5.
 
@@ -196,8 +179,6 @@ The “previous Docker” filename does not mean a separate container runtime is
 
 <a id="-빠른-시작"></a>
 
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## Quick start
 
 ```powershell
@@ -221,8 +202,6 @@ Prepare your own API key for new collection, and separately specify review input
 <a name="data-settings"></a>
 
 <a id="-데이터-구성과-분석-설정"></a>
-
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## Data and analysis settings
 
@@ -263,7 +242,7 @@ Fill in the `human_*` columns manually before calculating Cohen's κ. Default po
 
 ### Collection and rerun limitations
 
-**This is a non-probability sample focused on official channels and comments sorted by relevance.**
+This is a non-probability sample focused on official channels and comments sorted by relevance.
 
 It neither represents all consumers in each country nor establishes causality.
 
@@ -278,8 +257,6 @@ Preserve manually reviewed files separately before execution.
 <a name="troubleshooting"></a>
 
 <a id="️-문제-해결"></a>
-
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## Troubleshooting
 
@@ -298,8 +275,6 @@ Record collection conditions, review automated classifications, and compare the 
 
 <a id="-원문-수집분석-자료"></a>
 
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## Original collection and analysis materials
 
 | Material | Open |
@@ -316,8 +291,6 @@ The country/platform composition of the collected sample differs from a survey d
 <a name="research-details"></a>
 
 <a id="-연구구현의-세부-흐름"></a>
-
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## Methods and conditions by revision
 
@@ -383,7 +356,6 @@ This stage collects homepages, social-media posts, and comments from Korea, Chin
 | <a id="layout18-table-12-row-3"></a> Sheets and analysis | Produce CSV/Excel copies and country graphs, with chi-square, Kruskal–Wallis, and correlation analyses. |
 | <a id="layout18-table-12-row-4"></a> Human review | Create samples for filling human columns and provide functions for Cohen κ and agreement rates. |
 
-
 | Input or condition | Description |
 | :--- | :--- |
 | **Period** | START_DATE=2026-01-01·END_DATE=None |
@@ -412,7 +384,6 @@ Read Wilson intervals, chi-square/Cramér V, Kruskal–Wallis/ε², Mann–Whitn
 | <a id="layout18-table-15-row-2"></a> Collection and normalization | Homepage period filtering, permissive handling of failed robots lookups, and URL lowercasing affect sample composition and links. |
 | <a id="layout18-table-15-row-3"></a> Classification fallback | Failed sentiment-model loading switches to a dictionary method, and existing manual classifications take priority. |
 | <a id="layout18-table-15-row-4"></a> Reruns | CSV/Excel files and review samples with the same names are rewritten; preserve human-completed files separately. |
-
 
 [Files, key definitions, and usage order (Korean source)](../docs/revisions/step-2.md) · [Full comparison for this stage](../docs/revisions/step-2.patch)
 

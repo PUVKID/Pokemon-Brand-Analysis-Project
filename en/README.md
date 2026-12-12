@@ -1,10 +1,12 @@
 <!-- ky-reader:start -->
 <a name="pokémon-brand-analysis-project"></a>
-<p><picture><source media="(prefers-reduced-motion: reduce)" srcset="../assets/ky/mark-static.svg"><img src="../assets/ky/mark.svg" width="34" alt="" /></picture></p>
-<h1 id="project-title">Pokémon Brand Analysis Project</h1>
+<p><a href="https://puvkid.github.io/PUVKID/?lang=en#project=Pokemon-Brand-Analysis-Project"><img alt="PUVKID" src="https://raw.githubusercontent.com/PUVKID/PUVKID/main/assets/pages-style/v1/logo.svg" width="38" /></a></p>
+<h1 id="project-title">Pokémon Sentiment Analysis</h1>
 <p>Classify reviews and content and explore sentiment distributions.</p>
-<p><a href="../README.md">한국어</a> &nbsp;·&nbsp; <a href="README.md">English</a> &nbsp;·&nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=en#project=Pokemon-Brand-Analysis-Project">Open explorer ↗</a></p>
-<p><a href="docs/levels/level1.md">LEVEL 1 · Beginner</a> &nbsp;·&nbsp; <a href="docs/levels/level2.md">LEVEL 2 · Explorer</a> &nbsp;·&nbsp; <a href="docs/levels/level3.md">LEVEL 3 · Practitioner</a> &nbsp;·&nbsp; <a href="docs/levels/level4.md">LEVEL 4 · Advanced</a> &nbsp;·&nbsp; <a href="docs/levels/level5.md">LEVEL 5 · Expert</a></p>
+<p><a href="https://puvkid.github.io/PUVKID/?lang=en#project=Pokemon-Brand-Analysis-Project">Open portfolio ↗</a> &nbsp;·&nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=en#project=Pokemon-Brand-Analysis-Project&amp;view=rounds">Revisions</a> &nbsp;·&nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=en#project=Pokemon-Brand-Analysis-Project&amp;view=docs">Documents</a> &nbsp;·&nbsp; <a href="../README.md">한국어</a> &nbsp;·&nbsp; <a href="README.md">English</a></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PUVKID/PUVKID/main/assets/pages-style/v1/Pokemon-Brand-Analysis-Project-dark.svg" /><img alt="Reviews and social comments → Clean and categorize → Sentiment and topics → Compare by country" src="https://raw.githubusercontent.com/PUVKID/PUVKID/main/assets/pages-style/v1/Pokemon-Brand-Analysis-Project-light.svg" width="540" /></picture></p>
+<p>Reviews and social comments → Clean and categorize → Sentiment and topics → Compare by country</p>
+<p><strong>Reading level</strong> &nbsp; <a href="docs/levels/level1.md">1 Beginner</a> &nbsp;·&nbsp; <a href="docs/levels/level2.md">2 Explorer</a> &nbsp;·&nbsp; <a href="docs/levels/level3.md">3 Practitioner</a> &nbsp;·&nbsp; <a href="docs/levels/level4.md">4 Advanced</a> &nbsp;·&nbsp; <a href="docs/levels/level5.md">5 Expert</a></p>
 <!-- ky-reader:end -->
 
 <a id="-pokémon-brand-analysis-project"></a>

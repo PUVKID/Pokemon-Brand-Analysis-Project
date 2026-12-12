@@ -10,15 +10,15 @@
 
 <!-- reading-levels17:start -->
 <details>
-<summary>읽기 수준 선택</summary>
+<summary><strong>읽기 수준 선택</strong></summary>
 
 | 레벨 | 읽는 목적 |
-| --- | --- |
-| [LEVEL 1 - Beginner](../%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A81.md) | 목적과 입력·출력을 쉬운 말로 이해하기 |
-| [LEVEL 2 - Explorer](../%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A82.md) | 주요 기능과 전체 처리 흐름 살펴보기 |
-| [LEVEL 3 - Practitioner](../%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A83.md) | 설정·실행 순서와 결과 확인하기 |
-| [LEVEL 4 - Advanced](../%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A84.md) | 구현 선택과 조건·한계 비교하기 |
-| [LEVEL 5 - Expert](../%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md) | 세부 근거와 재현 조건 검토하기 |
+| :---: | :--- |
+| **[LEVEL 1 - Beginner](../%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A81.md)** | 목적과 입력·출력을 쉬운 말로 이해하기 |
+| **[LEVEL 2 - Explorer](../%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A82.md)** | 주요 기능과 전체 처리 흐름 살펴보기 |
+| **[LEVEL 3 - Practitioner](../%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A83.md)** | 설정·실행 순서와 결과 확인하기 |
+| **[LEVEL 4 - Advanced](../%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A84.md)** | 구현 선택과 조건·한계 비교하기 |
+| **[LEVEL 5 - Expert](../%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md)** | 세부 근거와 재현 조건 검토하기 |
 
 </details>
 <!-- reading-levels17:end -->
@@ -29,25 +29,33 @@
 
 <a id="-이-자료를-읽는-순서"></a>
 
+<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## 이 자료를 읽는 순서
 
-1. 노트북에서 수집 대상 URL·페이지 구조와 입력 파일 위치를 확인합니다.
+1.
+
+노트북에서 수집 대상 URL·페이지 구조와 입력 파일 위치를 확인합니다.
 2. 별점 우선 경로와 텍스트 추정 경로 중 사용할 방식을 정합니다.
 3. 키워드 사전·부정어 처리와 점수 구간을 확인하고 필요한 셀을 순서대로 읽습니다.
 4. 추천·중립·비추천의 분모와 수집·분류 실패 건수를 확인한 뒤 집계 결과를 해석합니다.
 
 <a id="-연결된-내용"></a>
 
+<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## 연결된 내용
 
 | 구성 | 읽을 내용 |
-| --- | --- |
-| 리뷰 수집 | requests·BeautifulSoup과 페이지 규칙으로 리뷰·별점을 찾습니다. |
-| 키워드 점수 | 키워드 가중치 합계와 간단한 부정 어 규칙을 이용해 1~5점으로 나눕니다. |
-| 선택 LLM | Gemini 배치 요청·재시도·배치 분할로 감성 점수를 구하는 별도 경로가 있습니다. |
-| 소셜 NPS | 4~5점 추천·3점 중립·1~2점 비 추천으로 분류해 비율 차를 계산합니다. |
+| :---: | :--- |
+| **리뷰 수집** | requests·BeautifulSoup과 페이지 규칙으로 리뷰·별점을 찾습니다. |
+| **키워드 점수** | 키워드 가중치 합계와 간단한 부정 어 규칙을 이용해 1~5점으로 나눕니다. |
+| **선택 LLM** | Gemini 배치 요청·재시도·배치 분할로 감성 점수를 구하는 별도 경로가 있습니다. |
+| **소셜 NPS** | 4~5점 추천·3점 중립·1~2점 비 추천으로 분류해 비율 차를 계산합니다. |
 
 <a id="-해석-범위"></a>
+
+<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 해석 범위
 

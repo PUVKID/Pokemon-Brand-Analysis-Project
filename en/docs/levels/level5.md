@@ -6,6 +6,11 @@
 
 # Pokémon Brand Analysis · Level 5 — Expert
 
-Compare proportions with their sample sizes and collection periods. Differences in the source mix can change the overall result.
+<img src="../../../assets/ky/section.svg" width="46" height="5" alt=""/>
+
+
+**Compare proportions with their sample sizes and collection periods.**
+
+Differences in the source mix can change the overall result.
 
 [Full project guide](../../README.md) · [Korean level 5](../../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md)

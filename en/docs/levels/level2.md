@@ -6,6 +6,11 @@
 
 # Pokémon Brand Analysis · Level 2 — Explorer
 
-The source and the sentiment label answer different questions. Keep the content type visible when reading the distribution.
+<img src="../../../assets/ky/section.svg" width="46" height="5" alt=""/>
+
+
+**The source and the sentiment label answer different questions.**
+
+Keep the content type visible when reading the distribution.
 
 [Full project guide](../../README.md) · [Korean level 2](../../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A82.md)

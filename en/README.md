@@ -2,6 +2,14 @@
 <a name="pokémon-brand-analysis-project"></a>
 <p><a href="https://puvkid.github.io/PUVKID/?lang=en#project=Pokemon-Brand-Analysis-Project"><img alt="PUVKID" src="https://raw.githubusercontent.com/PUVKID/PUVKID/main/assets/pages-style/v1/logo.svg" width="38" /></a></p>
 <h1 id="project-title">Pokémon Sentiment Analysis</h1>
+
+<!-- portfolio-doc-nav:start -->
+
+[한국어](../README.md) · [English](README.md) · [View portfolio ↗](https://puvkid.github.io/PUVKID/?lang=en#project=Pokemon-Brand-Analysis-Project&view=rounds)
+
+**Reading levels** · [1 Beginner](docs/levels/level1.md) · [2 Explorer](docs/levels/level2.md) · [3 Practitioner](docs/levels/level3.md) · [4 Advanced](docs/levels/level4.md) · [5 Expert](docs/levels/level5.md)
+
+<!-- portfolio-doc-nav:end -->
 <p>Classify reviews and content and explore sentiment distributions.</p>
 <p><a href="https://puvkid.github.io/PUVKID/?lang=en#project=Pokemon-Brand-Analysis-Project">Open portfolio ↗</a> &nbsp;·&nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=en#project=Pokemon-Brand-Analysis-Project&amp;view=rounds">Revisions</a> &nbsp;·&nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=en#project=Pokemon-Brand-Analysis-Project&amp;view=docs">Documents</a> &nbsp;·&nbsp; <a href="../README.md">한국어</a> &nbsp;·&nbsp; <a href="README.md">English</a></p>
 <p><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PUVKID/PUVKID/main/assets/pages-style/v1/Pokemon-Brand-Analysis-Project-dark.svg" /><img alt="Reviews and social comments → Clean and categorize → Sentiment and topics → Compare by country" src="https://raw.githubusercontent.com/PUVKID/PUVKID/main/assets/pages-style/v1/Pokemon-Brand-Analysis-Project-light.svg" width="540" /></picture></p>

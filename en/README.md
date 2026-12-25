@@ -161,11 +161,11 @@ Revision 1 is a preceding experiment using food-brand reviews.
 
 Actual ratings take priority when available; otherwise, keywords or the optional Gemini API estimate scores from 1~5.
 
-Scores of 4~5 are promoters, 3 is neutral, and 1~2 are detractors. The difference between two rounded proportions is calculated.
+Scores of 4–5 are promoters, 3 is neutral, and 1–2 are detractors. The difference between two rounded proportions is calculated.
 
 This is not a metric obtained directly from a 0~10 recommendation-intent survey.
 
-The actual keyword-score ranges are total ≥5 → score 5, 2~4 → 4, -1~1 → 3, -4~-2 → 2, and all others → 1.
+The actual keyword-score ranges are total ≥5 → score 5, 2–4 → 4, -1–1 → 3, -4–-2 → 2, and all others → 1.
 
 These differ from an earlier explanatory table near the beginning of the notebook, so use the function's values.
 
@@ -322,14 +322,14 @@ Its experimental workflow used food-brand reviews as input.
 | **Review collection** | requests, BeautifulSoup, and page rules locate reviews and ratings. |
 | **Keyword scores** | Weighted keyword totals and simple negation rules produce scores from 1~5. |
 | **Optional LLM** | A separate workflow obtains sentiment scores through Gemini batch requests, retries, and batch splitting. |
-| **Social NPS** | Scores 4~5 are promoters, 3 is neutral, and 1~2 are detractors; the difference between their proportions is calculated. |
+| **Social NPS** | Scores 4–5 are promoters, 3 is neutral, and 1–2 are detractors; the difference between their proportions is calculated. |
 
 | Input or condition | Description |
 | :--- | :--- |
 | **Base environment** | pandas·requests·BeautifulSoup·Matplotlib·Jupyter |
 | **Optional model** | google-genai and your own GOOGLE_API_KEY |
-| **Score ranges** | Total ≥5 → score 5, 2~4 → 4, -1~1 → 3, -4~-2 → 2, otherwise 1 |
-| **Classification** | 4~5 promoter·3 neutral·1~2 detractor |
+| **Score ranges** | Total ≥5 → score 5, 2–4 → 4, -1–1 → 3, -4–-2 → 2, otherwise 1 |
+| **Classification** | 4–5 promoter·3 neutral·1–2 detractor |
 
 The keyword function's score ranges differ in places from the notebook's earlier explanatory table; use the actual function.
 

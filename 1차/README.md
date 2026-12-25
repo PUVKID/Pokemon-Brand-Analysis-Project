@@ -2,6 +2,8 @@
 
 # 1차
 
+[이 차수의 읽기 수준](../docs/revisions/step-1.md) · [English reading guide](../en/docs/revisions/step-1.md)
+
 <!-- portfolio-doc-nav:start -->
 
 [프로젝트 개요](../README.md) · [포트폴리오에서 보기 ↗](https://puvkid.github.io/PUVKID/?lang=ko#project=Pokemon-Brand-Analysis-Project&view=doc&file=1%EC%B0%A8%2FREADME.md)
@@ -32,7 +34,7 @@
 | **리뷰 수집** | requests·BeautifulSoup과 페이지 규칙으로 리뷰·별 점을 찾습니다. |
 | **키워드 점수** | 키워드 가중치 합계와 간단한 부정 어 규칙을 이용해 1~5점으로 나눕니다. |
 | **선택 LLM** | Gemini 배치 요청·재시도·배치 분할로 감성 점수를 구하는 별도 경로가 있습니다. |
-| **소셜 NPS** | 4~5점 추천·3점 중립·1~2점 비 추천으로 분류해 비율 차를 계산합니다. |
+| **소셜 NPS** | 4~5점 추천·3점 중립·1~2점 비추천으로 분류해 비율 차를 계산합니다. |
 
 <a id="-이용-순서"></a>
 

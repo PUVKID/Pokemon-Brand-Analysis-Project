@@ -1,0 +1,45 @@
+# Revision 1 · Food-brand review analysis
+
+[Project overview](../../README.md) · [한국어](../../../docs/revisions/step-1.md) · [Original review notebook](../../../1차/brand_nps_auto_pipeline_v2.ipynb)
+
+[1 Beginner](#user-content-reading-level-1) · [2 Explorer](#user-content-reading-level-2) · [3 Practitioner](#user-content-reading-level-3) · [4 Advanced](#user-content-reading-level-4) · [5 Expert](#user-content-reading-level-5)
+
+<a id="reading-level-1"></a>
+
+## LEVEL 1 · Beginner
+
+The precursor notebook uses food-brand reviews to test an analysis workflow. Revision 2 has a separate Pokémon content collection.
+
+[Same level in Korean](../../../docs/revisions/step-1.md#user-content-reading-level-1) · [Next stage](step-2.md#user-content-reading-level-1)
+
+<a id="reading-level-2"></a>
+
+## LEVEL 2 · Explorer
+
+The notebook brings together review collection, available ratings or sentiment-based scoring, and comparison charts.
+
+[Same level in Korean](../../../docs/revisions/step-1.md#user-content-reading-level-2) · [Next stage](step-2.md#user-content-reading-level-2)
+
+<a id="reading-level-3"></a>
+
+## LEVEL 3 · Practitioner
+
+Read the scoring path and its fallback before comparing groups. Scores of 4–5 enter the promoter group, 3 enters neutral, and 1–2 enters the detractor group.
+
+[Same level in Korean](../../../docs/revisions/step-1.md#user-content-reading-level-3) · [Next stage](step-2.md#user-content-reading-level-3)
+
+<a id="reading-level-4"></a>
+
+## LEVEL 4 · Advanced
+
+Keyword scoring weights the first match position. Repeated occurrences do not add frequency weights. The optional model and rating paths can lead to scores through different mechanisms.
+
+[Same level in Korean](../../../docs/revisions/step-1.md#user-content-reading-level-4) · [Next stage](step-2.md#user-content-reading-level-4)
+
+<a id="reading-level-5"></a>
+
+## LEVEL 5 · Expert
+
+The social NPS proxy subtracts the rounded detractor share from the rounded promoter share. The source is rating and sentiment classification. A formal NPS score requires a 0–10 recommendation survey.
+
+[Same level in Korean](../../../docs/revisions/step-1.md#user-content-reading-level-5) · [Next stage](step-2.md#user-content-reading-level-5)

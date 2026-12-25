@@ -2,6 +2,8 @@
 
 # 2차
 
+[이 차수의 읽기 수준](../docs/revisions/step-2.md) · [English reading guide](../en/docs/revisions/step-2.md)
+
 <!-- portfolio-doc-nav:start -->
 
 [프로젝트 개요](../README.md) · [포트폴리오에서 보기 ↗](https://puvkid.github.io/PUVKID/?lang=ko#project=Pokemon-Brand-Analysis-Project&view=doc&file=2%EC%B0%A8%2FREADME.md)

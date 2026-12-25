@@ -13,3 +13,8 @@ The source and the sentiment label answer different questions.
 Keep the content type visible when reading the distribution.
 
 [Full project guide](../../README.md) · [Korean level 2](../../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A82.md)
+
+## Stages at this reading level
+
+- [Revision 1 · Food-brand review analysis](../revisions/step-1.md#user-content-reading-level-2)
+- [Revision 2 · Pokémon channels in Korea, China and Japan](../revisions/step-2.md#user-content-reading-level-2)

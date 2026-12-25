@@ -81,8 +81,8 @@
 
 | 차수·단계 | 주요 내용 | 자료 · 직전 비교 |
 | :---: | :--- | :---: |
-| <a id="layout18-table-3-row-1"></a> [1차](docs/revisions/step-1.md) | 브랜드 리뷰를 수집하고 별점 또는 감성 점수로 추천·중립·비추천 비율을 계산하는 선행 분석 노트북입니다.<br>식품 브랜드 리뷰를 입력으로 사용한 실험 흐름을 담았습니다. | [폴더](1%EC%B0%A8)<br>[전체 비교](docs/revisions/step-1.patch) |
-| <a id="layout18-table-3-row-2"></a> [2차](docs/revisions/step-2.md) | 한국·중국·일본의 홈페이지·SNS·댓글을 수집하거나 수동 CSV로 보완하고 목적·메시지·감성·행동 의도·토픽을 비교하는 분석 단계입니다. | [폴더](2%EC%B0%A8)<br>[전체 비교](docs/revisions/step-2.patch) |
+| <a id="layout18-table-3-row-1"></a> [1차](docs/revisions/step-1.md) · [English](en/docs/revisions/step-1.md) | 브랜드 리뷰를 수집하고 별점 또는 감성 점수로 추천·중립·비추천 비율을 계산하는 선행 분석 노트북입니다.<br>식품 브랜드 리뷰를 입력으로 사용한 실험 흐름을 담았습니다. | [폴더](1%EC%B0%A8)<br>[전체 비교](docs/revisions/step-1.patch) |
+| <a id="layout18-table-3-row-2"></a> [2차](docs/revisions/step-2.md) · [English](en/docs/revisions/step-2.md) | 한국·중국·일본의 홈페이지·SNS·댓글을 수집하거나 수동 CSV로 보완하고 목적·메시지·감성·행동 의도·토픽을 비교하는 분석 단계입니다. | [폴더](2%EC%B0%A8)<br>[전체 비교](docs/revisions/step-2.patch) |
 
 <a name="introduction"></a>
 
@@ -294,7 +294,7 @@ python -m jupyter lab "2차/포켓몬30주년_올인원.ipynb"
 | **리뷰 수집** | requests·BeautifulSoup과 페이지 규칙으로 리뷰·별점을 찾습니다. |
 | **키워드 점수** | 키워드 가중치 합계와 간단한 부정 어 규칙을 이용해 1~5점으로 나눕니다. |
 | **선택 LLM** | Gemini 배치 요청·재시도·배치 분할로 감성 점수를 구하는 별도 경로가 있습니다. |
-| **소셜 NPS** | 4~5점 추천·3점 중립·1~2점 비 추천으로 분류해 비율 차를 계산합니다. |
+| **소셜 NPS** | 4~5점 추천·3점 중립·1~2점 비추천으로 분류해 비율 차를 계산합니다. |
 
 | 입력·실행 조건 | 내용 |
 | :---: | :--- |
@@ -314,7 +314,7 @@ LLM 경로는 리뷰 본문을 외부 API로 보내며, 재시도·배치 분할
 | **수집 조건** | 페이지 구조·선택 표본·별점 유무가 결과에 영향을 줍니다. |
 | **설치 셀** | 패키지 설치와 외부 API 셀을 실행 전에 구분합니다. |
 
-[파일 구성·핵심 정의·사용 순서](docs/revisions/step-1.md) · [이 단계 전체 비교](docs/revisions/step-1.patch)
+[파일 구성·핵심 정의·사용 순서](docs/revisions/step-1.md) · [English](en/docs/revisions/step-1.md) · [이 단계 전체 비교](docs/revisions/step-1.patch)
 
 <a id="-2차--한중일-포켓몬-콘텐츠-비교"></a>
 
@@ -361,7 +361,7 @@ LLM 경로는 리뷰 본문을 외부 API로 보내며, 재시도·배치 분할
 | <a id="layout18-table-15-row-3"></a> 분류 대체 | 감성 모델 로드 실패 시 사전 방식으로 전환하고 수동 분류값이 있으면 우선합니다. |
 | <a id="layout18-table-15-row-4"></a> 재실행 | 같은 이름의 CSV·Excel·검수 표본을 다시 쓰므로 사람이 채운 파일은 별도 보관합니다. |
 
-[파일 구성·핵심 정의·사용 순서](docs/revisions/step-2.md) · [이 단계 전체 비교](docs/revisions/step-2.patch)
+[파일 구성·핵심 정의·사용 순서](docs/revisions/step-2.md) · [English](en/docs/revisions/step-2.md) · [이 단계 전체 비교](docs/revisions/step-2.patch)
 
 [차수별 안내 변경](docs/changes/2026-11-03-%EC%B0%A8%EC%88%98%EB%B3%84%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%EC%95%88%EB%82%B4.md)
 

@@ -83,8 +83,8 @@ Revision 2 organizes collection and classification.
 
 | Revision or stage | Main content | Materials and comparison with the previous version |
 | :--- | :--- | :--- |
-| <a id="layout18-table-3-row-1"></a> [Revision 1 (Korean source)](../docs/revisions/step-1.md) | A preceding analysis notebook that collects brand reviews and calculates promoter, neutral, and detractor proportions from ratings or sentiment scores.<br>Its experimental workflow used food-brand reviews as input. | [Folder](../1%EC%B0%A8)<br>[Full comparison](../docs/revisions/step-1.patch) |
-| <a id="layout18-table-3-row-2"></a> [Revision 2 (Korean source)](../docs/revisions/step-2.md) | An analysis stage that collects homepages, social-media posts, and comments from Korea, China, and Japan, or supplements them with manual CSV data, then compares purpose, messages, sentiment, behavioral intent, and topics. | [Folder](../2%EC%B0%A8)<br>[Full comparison](../docs/revisions/step-2.patch) |
+| <a id="layout18-table-3-row-1"></a> [Revision 1](docs/revisions/step-1.md) · [한국어](../docs/revisions/step-1.md) | A preceding analysis notebook that collects brand reviews and calculates promoter, neutral, and detractor proportions from ratings or sentiment scores.<br>Its experimental workflow used food-brand reviews as input. | [Folder](../1%EC%B0%A8)<br>[Full comparison](../docs/revisions/step-1.patch) |
+| <a id="layout18-table-3-row-2"></a> [Revision 2](docs/revisions/step-2.md) · [한국어](../docs/revisions/step-2.md) | An analysis stage that collects homepages, social-media posts, and comments from Korea, China, and Japan, or supplements them with manual CSV data, then compares purpose, messages, sentiment, behavioral intent, and topics. | [Folder](../2%EC%B0%A8)<br>[Full comparison](../docs/revisions/step-2.patch) |
 
 <a name="introduction"></a>
 
@@ -346,7 +346,7 @@ Check both how this fallback mixes with neutral responses and how the metric sub
 | **Collection conditions** | Page structure, selected samples, and the availability of ratings influence results. |
 | **Installation cells** | Identify package-installation and external-API cells before execution. |
 
-[Files, key definitions, and usage order (Korean source)](../docs/revisions/step-1.md) · [Full comparison for this stage](../docs/revisions/step-1.patch)
+[Files, key definitions, and usage order](docs/revisions/step-1.md) · [한국어](../docs/revisions/step-1.md) · [Full comparison for this stage](../docs/revisions/step-1.patch)
 
 <a id="-2차--한중일-포켓몬-콘텐츠-비교"></a>
 
@@ -395,7 +395,7 @@ Read Wilson intervals, chi-square/Cramér V, Kruskal–Wallis/ε², Mann–Whitn
 | <a id="layout18-table-15-row-3"></a> Classification fallback | Failed sentiment-model loading switches to a dictionary method, and existing manual classifications take priority. |
 | <a id="layout18-table-15-row-4"></a> Reruns | CSV/Excel files and review samples with the same names are rewritten; preserve human-completed files separately. |
 
-[Files, key definitions, and usage order (Korean source)](../docs/revisions/step-2.md) · [Full comparison for this stage](../docs/revisions/step-2.patch)
+[Files, key definitions, and usage order](docs/revisions/step-2.md) · [한국어](../docs/revisions/step-2.md) · [Full comparison for this stage](../docs/revisions/step-2.patch)
 
 [Changes to the revision guides (Korean source)](../docs/changes/2026-11-03-%EC%B0%A8%EC%88%98%EB%B3%84%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%EC%95%88%EB%82%B4.md)
 

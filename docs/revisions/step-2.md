@@ -24,6 +24,8 @@
 
 ## 레벨 1 · 입문
 
+[English · same level](../../en/docs/revisions/step-2.md#user-content-reading-level-1)
+
 <a id="semantic-collection-level-1"></a>
 
 | 항목 | 이 차수의 내용 |
@@ -105,6 +107,8 @@
 <a id="level-2---explorer"></a>
 
 ## 레벨 2 · 초급
+
+[English · same level](../../en/docs/revisions/step-2.md#user-content-reading-level-2)
 
 <a id="semantic-collection-level-2"></a>
 
@@ -188,6 +192,8 @@ Wilson은 비율 추정,Cramér’s V/ε² 는 효과 크기,Bonferroni 는 비�
 
 ## 레벨 3 · 중급
 
+[English · same level](../../en/docs/revisions/step-2.md#user-content-reading-level-3)
+
 <a id="semantic-collection-level-3"></a>
 
 | 항목 | 이 차수의 내용 |
@@ -270,6 +276,8 @@ data의 원자료와 검수 파일을 구분하고 human 열의 채움 상태를
 
 ## 레벨 4 · 고급
 
+[English · same level](../../en/docs/revisions/step-2.md#user-content-reading-level-4)
+
 <a id="semantic-collection-level-4"></a>
 
 | 항목 | 이 차수의 내용 |
@@ -350,11 +358,13 @@ data의 원자료와 검수 파일을 구분하고 human 열의 채움 상태를
 
 ## 레벨 5 · 전문가
 
+[English · same level](../../en/docs/revisions/step-2.md#user-content-reading-level-5)
+
 <a id="semantic-collection-level-5"></a>
 
 ### LEVEL 5·2차수집과 자동 분류의 준비
 
-국가 순서·기간·채널/댓글 상한·정렬·인증 분기·분류 우선순위를 재현 명세로 유지합니다.수동·모델·사전 라벨은 출처가 다르며 자동 수집 성공을 모집단 대표성이나 사람 정답 검증으로 해석할 수 없습니다.
+국가 순서·기간·채널/댓글 상한·정렬·인증 분기·분류 우선순위를 재현 명세로 유지합니다. 수동·모델·사전 라벨은 출처가 다르며 자동 수집 성공을 모집단 대표성이나 사람 정답 검증으로 해석할 수 없습니다.
 
 | 조건·자료 | 의미와 확인 방법 |
 | :---: | :--- |
@@ -368,7 +378,7 @@ data의 원자료와 검수 파일을 구분하고 human 열의 채움 상태를
 
 ### LEVEL 5 · 비율·검정·관계 분석을 구분하기
 
-분모·제외규칙·미제공값 코드·비율 구간·효과크기·다중 비교 보정과 원자료의 비확률 표 집을 함께 검토합니다.
+분모·제외규칙·미제공값 코드·비율 구간·효과크기·다중 비교 보정과 원자료의 비확률 표집을 함께 검토합니다.
 
 Spearman 관계나 유의성만으로 국가 전체 여론·캠페인 인과 효과를 주장할 수 없으며 원문에 없는 검정 공 식/성과를 만들지 않습니다.
 
@@ -396,7 +406,7 @@ Spearman 관계나 유의성만으로 국가 전체 여론·캠페인 인과 효
 
 ### LEVEL 5 · 재실행·수집 실패와 해석의 한계
 
-비확률 표 집·플랫폼별 기간/미제공값·접근 정책·식별자 변환·재작성·분류 대체를 재현 한계로 보존합니다.
+비확률 표집·플랫폼별 기간/미제공값·접근 정책·식별자 변환·재작성·분류 대체를 재현 한계로 보존합니다.
 
 기본 사본과 이전 사본의 인증 차이를 기록하고 저장 행수나 통계 유의성을 국민 전체 대표성으로 확대하지 않습니다.
 

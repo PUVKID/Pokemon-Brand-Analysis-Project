@@ -15,3 +15,8 @@ The project examines how people express opinions about a brand in reviews and ot
 [Full project guide](../../README.md) · [Korean level 1](../../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A81.md)
 
 </div>
+
+## Stages at this reading level
+
+- [Revision 1 · Food-brand review analysis](../revisions/step-1.md#user-content-reading-level-1)
+- [Revision 2 · Pokémon channels in Korea, China and Japan](../revisions/step-2.md#user-content-reading-level-1)

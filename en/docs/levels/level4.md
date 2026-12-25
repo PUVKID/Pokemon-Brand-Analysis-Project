@@ -13,3 +13,8 @@ Look for repeated posts, mixed sentiment and negation.
 A single label can obscure conflicting opinions in one review.
 
 [Full project guide](../../README.md) · [Korean level 4](../../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A84.md)
+
+## Stages at this reading level
+
+- [Revision 1 · Food-brand review analysis](../revisions/step-1.md#user-content-reading-level-4)
+- [Revision 2 · Pokémon channels in Korea, China and Japan](../revisions/step-2.md#user-content-reading-level-4)

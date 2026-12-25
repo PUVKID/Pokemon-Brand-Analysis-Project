@@ -10,6 +10,8 @@
 
 # 2차
 
+[이 차수의 읽기 수준](../../docs/revisions/step-2.md) · [English reading guide](../../en/docs/revisions/step-2.md)
+
 <!-- reading-levels17:start -->
 <details>
 <summary><strong>읽기 수준 선택</strong></summary>

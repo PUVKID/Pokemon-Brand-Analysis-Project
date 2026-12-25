@@ -16,6 +16,13 @@ Compare individual examples with their labels before interpreting the summary ch
 
 </div>
 
+## Read the saved evidence in sequence
+
+1. Identify the stage, collection period, platform and unit of observation.
+2. For food-brand reviews, check whether the score came from a rating or a sentiment fallback. Scores 4–5 enter the promoter group, 3 the neutral group, and 1–2 the detractor group.
+3. For Pokémon channels, compare the published count with the collection and classification rules. Record any manual-review denominator separately.
+4. Treat rerunning collection or calling an external service as a separate step from reading the archived results.
+
 ## Stages at this reading level
 
 - [Revision 1 · Food-brand review analysis](../revisions/step-1.md#user-content-reading-level-3)

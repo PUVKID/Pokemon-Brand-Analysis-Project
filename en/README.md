@@ -19,7 +19,7 @@
 
 <a id="-pokémon-brand-analysis-project"></a>
 
-This project classifies Pokémon-related reviews and content and visualizes sentiment-analysis results.
+The first revision tests review scoring with food-brand data. The second classifies content and comments from selected Pokémon channels in Korea, China, and Japan.
 
 <!-- reading-levels17:start -->
 

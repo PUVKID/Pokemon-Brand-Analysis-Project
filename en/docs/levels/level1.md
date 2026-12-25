@@ -16,6 +16,10 @@ The project examines how people express opinions about a brand in reviews and ot
 
 </div>
 
+## Two stages, two sources
+
+Revision 1 develops the workflow on food-brand reviews. Revision 2 compares Pokémon content and comments from selected channels in Korea, China and Japan. Start with the stage that matches your question. A labeled comment describes one collected item.
+
 ## Stages at this reading level
 
 - [Revision 1 · Food-brand review analysis](../revisions/step-1.md#user-content-reading-level-1)

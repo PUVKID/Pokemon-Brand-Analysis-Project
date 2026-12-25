@@ -14,6 +14,12 @@ Differences in the source mix can change the overall result.
 
 [Full project guide](../../README.md) · [Korean level 5](../../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md)
 
+## Report the proxy and the sample separately
+
+The food-brand notebook’s social NPS proxy subtracts the rounded detractor share from the rounded promoter share. It uses ratings or sentiment scores. Formal NPS uses a 0–10 recommendation question.
+
+The Pokémon tables count automated classifications in the archived sample. Report the channel and denominator with each proportion. Consumer-wide or causal conclusions and human agreement require separate evidence.
+
 ## Stages at this reading level
 
 - [Revision 1 · Food-brand review analysis](../revisions/step-1.md#user-content-reading-level-5)

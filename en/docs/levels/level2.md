@@ -14,6 +14,16 @@ Keep the content type visible when reading the distribution.
 
 [Full project guide](../../README.md) · [Korean level 2](../../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A82.md)
 
+## Keep channel, unit and label together
+
+| Record | What the analysis labels |
+| --- | --- |
+| Revision 1 food-brand reviews | A review rating or a sentiment-based score, then a promoter, neutral or detractor group. |
+| Revision 2 homepages and social posts | Purpose and message categories. |
+| Revision 2 comments | Sentiment and behavioral intent, with topic analysis supporting comparisons. |
+
+Use the unit described in each table. A homepage and a comment are different observations.
+
 ## Stages at this reading level
 
 - [Revision 1 · Food-brand review analysis](../revisions/step-1.md#user-content-reading-level-2)

@@ -329,7 +329,7 @@ LLM 경로는 리뷰 본문을 외부 API로 보내며, 재시도·배치 분할
 
 | 구성 | 처리 내용 |
 | :---: | :--- |
-| <a id="layout18-table-12-row-1"></a> 입력과 수집 | 원본 Excel6개, YouTube·홈페이지와 수동 CSV를 연결합니다. |
+| <a id="layout18-table-12-row-1"></a> 입력과 수집 | 원본 Excel 파일 6개, YouTube·홈페이지와 수동 CSV를 연결합니다. |
 | <a id="layout18-table-12-row-2"></a> 분류 | 목적 3 종·제안 4 종·내부자형/초대형·감성-1/0/1·행동 의도 O/X·토픽을 정리합니다. |
 | <a id="layout18-table-12-row-3"></a> 시트와 분석 | CSV·Excel 사본, 국가별 그래프와 카이제곱·Kruskal–Wallis·상관 분석을 구성합니다. |
 | <a id="layout18-table-12-row-4"></a> 사람 검수 | human 열을 채울 표본을 만들고 Cohen κ·일치율을 계산하는 함수를 제공합니다. |

@@ -203,7 +203,7 @@ GOOGLE_API_KEY와 설치 셀은 새 요청 전에 점검합니다. 예전 설명
 
 [목적](#purpose) · [기능](#features) · [입출력](#flow) · [구성](#files) · [준비](#setup) · [사용법](#usage) · [결과](#results) · [제약](#limits) · [변경](#changes)
 
-<a name="purpose"></a>
+<div id="purpose"></div>
 
 <a id="-이-단계에서-하는-일"></a>
 
@@ -213,7 +213,7 @@ GOOGLE_API_KEY와 설치 셀은 새 요청 전에 점검합니다. 예전 설명
 
 리뷰 기반 소셜 NPS와 0~10점 추천 의향 설문 기반 NPS를 구분해 읽습니다.
 
-<a name="features"></a>
+<div id="features"></div>
 
 <a id="-주요-기능과-처리-방식"></a>
 
@@ -226,7 +226,7 @@ GOOGLE_API_KEY와 설치 셀은 새 요청 전에 점검합니다. 예전 설명
 | **선택 LLM** | Gemini 배치 요청·재시도·배치 분할로 감성 점수를 구하는 별도 경로가 있습니다. |
 | **소셜 NPS** | 4–5점 추천·3점 중립·1–2점 비추천으로 분류해 비율 차를 계산합니다. |
 
-<a name="flow"></a>
+<div id="flow"></div>
 
 <a id="-입력--처리--출력"></a>
 
@@ -238,7 +238,7 @@ GOOGLE_API_KEY와 설치 셀은 새 요청 전에 점검합니다. 예전 설명
 | **별점 없는 리뷰** | 키워드 또는 LLM 점수화 | 1~5점과 감성 단서 |
 | **리뷰 점수** | 추천·중립·비추천 집계 | 소셜 NPS와 그래프 |
 
-<a name="files"></a>
+<div id="files"></div>
 
 <a id="-파일과-핵심-처리"></a>
 
@@ -260,7 +260,7 @@ GOOGLE_API_KEY와 설치 셀은 새 요청 전에 점검합니다. 예전 설명
 | :--- | :--- |
 | <a id="layout18-table-25-row-1"></a> [1차/brand_nps_auto_pipeline_v2.ipynb](../../1%EC%B0%A8/brand_nps_auto_pipeline_v2.ipynb) | 셀 5: `setup_nanumgothic_style`<br>셀 9: `fetch_html` · `is_allowed_by_robots` · `build_page_url` · `extract_rating_from_row` · `extract_cafe24_review_rows` · `guess_review_elements` · `collect_reviews_auto`<br>셀 16: `_is_negated` · `score_review_keyword` · `classify_nps`<br>셀 17: `get_gemini_client` · `build_keyword_reference_block` · `_build_batch_prompt` · `score_reviews_llm_batch`<br>셀 27: `parse_keyword_field` |
 
-<a name="setup"></a>
+<div id="setup"></div>
 
 <a id="️-환경과-설정"></a>
 
@@ -273,7 +273,7 @@ GOOGLE_API_KEY와 설치 셀은 새 요청 전에 점검합니다. 예전 설명
 | **점수 구간** | 합계 ≥5 →5점,2–4 →4점,-1 – 1 →3점,-4 – -2 →2점, 나머지 1점 |
 | **분류** | 4–5 추천·3 중립·1–2 비추천 |
 
-<a name="usage"></a>
+<div id="usage"></div>
 
 <a id="-준비와-사용-순서"></a>
 
@@ -286,7 +286,7 @@ GOOGLE_API_KEY와 설치 셀은 새 요청 전에 점검합니다. 예전 설명
 3. 키워드 사전·부정어 처리와 점수 구간을 확인하고 필요한 셀을 순서대로 읽습니다.
 4. 추천·중립·비추천의 분모와 수집·분류 실패 건수를 확인한 뒤 집계 결과를 해석합니다.
 
-<a name="results"></a>
+<div id="results"></div>
 
 <a id="-결과를-읽는-방법"></a>
 
@@ -298,7 +298,7 @@ GOOGLE_API_KEY와 설치 셀은 새 요청 전에 점검합니다. 예전 설명
 
 LLM 경로는 리뷰 본문을 외부 API로 보내며, 재시도·배치 분할 후에도 실패한 건은 3점으로 처리합니다. 이 대체 값이 중립 반응에 섞이는 점과 반올림 한 비율 차로 지표를 계산하는 방식을 함께 확인합니다.
 
-<a name="limits"></a>
+<div id="limits"></div>
 
 <a id="️-알려진-제약과-확인-지점"></a>
 
@@ -311,7 +311,7 @@ LLM 경로는 리뷰 본문을 외부 API로 보내며, 재시도·배치 분할
 | **수집 조건** | 페이지 구조·선택 표본·별점 유무가 결과에 영향을 줍니다. |
 | **설치 셀** | 패키지 설치와 외부 API 셀을 실행 전에 구분합니다. |
 
-<a name="changes"></a>
+<div id="changes"></div>
 
 <a id="-이전-단계와의-변화"></a>
 

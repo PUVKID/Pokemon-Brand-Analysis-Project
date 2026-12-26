@@ -20,5 +20,7 @@ The food-brand notebook weights a keyword’s first match position and does not 
 
 ## Stages at this reading level
 
+The archived YouTube CSVs cover Korea and Japan. The homepage CSV covers Korea, China, and Japan. Compare the same source type before comparing country counts.
+
 - [Revision 1 · Food-brand review analysis](../revisions/step-1.md#user-content-reading-level-4)
 - [Revision 2 · Pokémon channels in Korea, China and Japan](../revisions/step-2.md#user-content-reading-level-4)

@@ -25,5 +25,7 @@ Compare individual examples with their labels before interpreting the summary ch
 
 ## Stages at this reading level
 
+All human annotation columns are blank in the three public review-sample CSVs. The files contain 100 comment rows, 28 social-post rows, and 35 homepage rows.
+
 - [Revision 1 · Food-brand review analysis](../revisions/step-1.md#user-content-reading-level-3)
 - [Revision 2 · Pokémon channels in Korea, China and Japan](../revisions/step-2.md#user-content-reading-level-3)

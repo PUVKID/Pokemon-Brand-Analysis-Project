@@ -246,7 +246,7 @@ Revision 1 social NPS is calculated from review/sentiment scores; its measuremen
 | **Association** | Spearman correlation between post engagement and mean comment sentiment |
 | **Review samples** | Up to 50 comments per country, and up to 14 posts and 14 homepage items per country |
 
-Fill in the `human_*` columns manually before calculating Cohen's κ. Default post and homepage samples contain 14 items per country, each up to 42 overall; actual counts can be smaller depending on available data. For partially reviewed files, valid-pair denominators for κ and agreement rates may differ, so inspect the sample.
+Fill in the `human_*` columns manually before calculating Cohen's κ. The workflow samples up to 14 items per country for both posts and homepages, up to 42 per source type if all three countries have enough rows. In the current code, n counts rows with a nonmissing human label. Raw agreement compares string values across all rows of the file. Cohen’s κ uses only pairs where both values are present and nonempty. The three denominators can differ when annotation is incomplete, and two missing values may compare equal after conversion to strings. The report skips fields with no human labels, as in the public samples.
 
 <a id="-수집과-재실행의-한계"></a>
 
@@ -382,7 +382,7 @@ These are row counts in the preserved data and review-sample files.
 | **Posts** | 400 rows | 28 rows |
 | **Homepages** | 73 rows | 35 rows |
 
-The number of rows in a review-sample file is not the number of items whose human review has been completed.
+The archived CSVs contain 5,585 comments and 400 social posts, all from YouTube in Korea and Japan. The homepage CSV contains 22 rows from Korea, 44 from China, and seven from Japan, for 73 rows in total. All human annotation columns are blank in the three public review-sample CSVs. The files contain 100 comment rows, 28 social-post rows, and 35 homepage rows.
 
 Engagement is (likes + comments + shares)/views ×100. Unavailable YouTube share counts are recorded as 0.
 

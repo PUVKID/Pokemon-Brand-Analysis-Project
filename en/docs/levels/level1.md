@@ -22,5 +22,7 @@ Revision 1 develops the workflow on food-brand reviews. Revision 2 compares Pok�
 
 ## Stages at this reading level
 
+The two archived social CSVs cover YouTube in Korea and Japan. The homepage CSV also includes China. The human annotation columns in the review samples are blank.
+
 - [Revision 1 · Food-brand review analysis](../revisions/step-1.md#user-content-reading-level-1)
 - [Revision 2 · Pokémon channels in Korea, China and Japan](../revisions/step-2.md#user-content-reading-level-1)

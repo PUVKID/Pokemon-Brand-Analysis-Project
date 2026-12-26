@@ -22,5 +22,7 @@ The Pokémon tables count automated classifications in the archived sample. Repo
 
 ## Stages at this reading level
 
+All human annotation columns are blank in the three public review-sample CSVs. The files contain 100 comment rows, 28 social-post rows, and 35 homepage rows. In the current code, n counts rows with a nonmissing human label. Raw agreement compares string values across all rows of the file. Cohen’s κ uses only pairs where both values are present and nonempty. The three denominators can differ when annotation is incomplete, and two missing values may compare equal after conversion to strings. The report skips fields with no human labels, as in the public samples.
+
 - [Revision 1 · Food-brand review analysis](../revisions/step-1.md#user-content-reading-level-5)
 - [Revision 2 · Pokémon channels in Korea, China and Japan](../revisions/step-2.md#user-content-reading-level-5)

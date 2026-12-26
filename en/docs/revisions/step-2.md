@@ -44,4 +44,8 @@ The analysis uses 95% Wilson intervals for the proportions within each collected
 
 The aggregate tables describe the archived classification output. Generalization to all consumers, causal claims and human agreement require separate evidence.
 
+The archived CSVs contain 5,585 comments and 400 social posts, all from YouTube in Korea and Japan. The homepage CSV contains 22 rows from Korea, 44 from China, and seven from Japan, for 73 rows in total. All human annotation columns are blank in the three public review-sample CSVs. The files contain 100 comment rows, 28 social-post rows, and 35 homepage rows.
+
+In the current code, n counts rows with a nonmissing human label. Raw agreement compares string values across all rows of the file. Cohen’s κ uses only pairs where both values are present and nonempty. The three denominators can differ when annotation is incomplete, and two missing values may compare equal after conversion to strings. The report skips fields with no human labels, as in the public samples.
+
 [Same level in Korean](../../../docs/revisions/step-2.md#user-content-reading-level-5) · [Previous stage](step-1.md#user-content-reading-level-5)

@@ -28,5 +28,7 @@ Use the unit described in each table. A homepage and a comment are different obs
 
 ## Stages at this reading level
 
+The archived CSVs contain 5,585 comments and 400 social posts, all from YouTube in Korea and Japan. The homepage CSV contains 22 rows from Korea, 44 from China, and seven from Japan, for 73 rows in total. Check these archived files separately from other collection routes.
+
 - [Revision 1 · Food-brand review analysis](../revisions/step-1.md#user-content-reading-level-2)
 - [Revision 2 · Pokémon channels in Korea, China and Japan](../revisions/step-2.md#user-content-reading-level-2)

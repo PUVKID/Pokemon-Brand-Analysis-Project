@@ -62,7 +62,7 @@ Revision 2 organizes collection and classification.
 
 <a name="preview"></a>
 
-<a name="input-processing-output"></a>
+<div id="input-processing-output"></div>
 
 <a id="-입력처리출력"></a>
 
@@ -117,7 +117,7 @@ flowchart LR
     D --> G[Human-review samples]
 ```
 
-<a name="repository-structure"></a>
+<div id="repository-structure"></div>
 
 <a id="-저장소-구성"></a>
 
@@ -185,7 +185,7 @@ The base file optionally reads `YOUTUBE_API_KEY` and skips YouTube if it is abse
 
 The “previous Docker” filename does not mean a separate container runtime is included.
 
-<a name="quick-start"></a>
+<div id="quick-start"></div>
 
 <a id="-빠른-시작"></a>
 
@@ -209,7 +209,7 @@ Revision 2 includes its 6 input Excel files, preserved collection CSV files, rev
 
 Prepare your own API key for new collection, and separately specify review input for the Revision 1 analysis.
 
-<a name="data-settings"></a>
+<div id="data-settings"></div>
 
 <a id="-데이터-구성과-분석-설정"></a>
 

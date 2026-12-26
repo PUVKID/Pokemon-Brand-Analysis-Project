@@ -44,7 +44,7 @@
 [전체 차수 목차](docs/REVISION_INDEX.md) ·
 [핵심 구성](#input-processing-output)
 
-<a id="-주요-개발-내용"></a>
+<div id="-주요-개발-내용"></div>
 
 ## 구현 요약
 
@@ -60,9 +60,9 @@
 
 <a name="preview"></a>
 
-<a name="input-processing-output"></a>
+<div id="input-processing-output"></div>
 
-<a id="-입력처리출력"></a>
+<div id="-입력처리출력"></div>
 
 ## 입력·처리·출력
 
@@ -75,7 +75,7 @@
 
 ---
 
-<a id="️-차수별-프로젝트-안내"></a>
+<div id="️-차수별-프로젝트-안내"></div>
 
 ## 전체 차수
 
@@ -86,7 +86,7 @@
 
 <a name="introduction"></a>
 
-<a id="-프로젝트-소개"></a>
+<div id="-프로젝트-소개"></div>
 
 ## 연구 방법
 
@@ -113,9 +113,9 @@ flowchart LR
     D --> G[사람 검수 표본]
 ```
 
-<a name="repository-structure"></a>
+<div id="repository-structure"></div>
 
-<a id="-저장소-구성"></a>
+<div id="-저장소-구성"></div>
 
 ## 저장소 구성
 
@@ -137,7 +137,7 @@ flowchart LR
 
 <a name="implementation"></a>
 
-<a id="-주요-기술"></a>
+<div id="-주요-기술"></div>
 
 ## 주요 기술
 
@@ -171,9 +171,9 @@ LLM 경로는 모든 리뷰 본문을 외부 API에 보내고, 재시도·배치
 
 이전 Docker 이름이 별도 컨테이너 실행 환경의 포함을 뜻하지는 않습니다.
 
-<a name="quick-start"></a>
+<div id="quick-start"></div>
 
-<a id="-빠른-시작"></a>
+<div id="-빠른-시작"></div>
 
 ## 빠른 시작
 
@@ -193,9 +193,9 @@ python -m jupyter lab "2차/포켓몬30주년_올인원.ipynb"
 
 새 수집에는 본인의 API 키를 준비하고, 1차 리뷰 분석에는 사용할 리뷰 입력을 별도로 지정합니다.
 
-<a name="data-settings"></a>
+<div id="data-settings"></div>
 
-<a id="-데이터-구성과-분석-설정"></a>
+<div id="-데이터-구성과-분석-설정"></div>
 
 ## 데이터 구성과 분석 설정
 
@@ -242,7 +242,7 @@ python -m jupyter lab "2차/포켓몬30주년_올인원.ipynb"
 
 <a name="troubleshooting"></a>
 
-<a id="️-문제-해결"></a>
+<div id="️-문제-해결"></div>
 
 ## 문제 해결
 
@@ -259,7 +259,7 @@ python -m jupyter lab "2차/포켓몬30주년_올인원.ipynb"
 
 수집 조건을 남기고, 자동 분류를 검수하며 비교합니다.
 
-<a id="-원문-수집분석-자료"></a>
+<div id="-원문-수집분석-자료"></div>
 
 ## 원문 수집·분석 자료
 
@@ -274,7 +274,7 @@ python -m jupyter lab "2차/포켓몬30주년_올인원.ipynb"
 
 <a name="research-details"></a>
 
-<a id="-연구구현의-세부-흐름"></a>
+<div id="-연구구현의-세부-흐름"></div>
 
 ## 차수별 방법과 조건
 

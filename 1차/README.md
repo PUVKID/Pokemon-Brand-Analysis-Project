@@ -1,6 +1,8 @@
 <a id="-1차"></a>
 
-# 1차
+# 1차 · 식품 브랜드 리뷰 예비 분석
+
+<div id="1차"></div>
 
 [이 차수의 읽기 수준](../docs/revisions/step-1.md) · [English reading guide](../en/docs/revisions/step-1.md)
 

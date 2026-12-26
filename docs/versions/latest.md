@@ -8,7 +8,9 @@
 
 <a id="-2차"></a>
 
-# 2차
+# 2차 · 한·중·일 포켓몬 웹사이트·SNS 게시물과 댓글 분석
+
+<div id="2차"></div>
 
 [이 차수의 읽기 수준](../../docs/revisions/step-2.md) · [English reading guide](../../en/docs/revisions/step-2.md)
 
@@ -37,7 +39,7 @@
 
 1.
 
-입력 Excel6개와 DATA_DIR·시트 구조를 확인합니다.
+입력 Excel 파일 6개와 DATA_DIR·시트 구조를 확인합니다.
 2. 수집 기간·공식 채널 링크와 API를 사용할 범위를 정하고 미지원 자료는 수동 CSV에 준비합니다.
 3. 수집→분류→시트 사본 작성→분석 구간을 나누어 읽고 필요한 단계만 실행합니다.
 4. human 열을 사람이 채운 표본을 별도로 보관한 뒤 κ·일치율의 유효쌍 수를 확인합니다.
@@ -49,7 +51,7 @@
 
 | 구성 | 읽을 내용 |
 | :---: | :--- |
-| <a id="layout18-table-1-row-1"></a> 입력과 수집 | 원본 Excel6개, YouTube·홈페이지와 수동 CSV를 연결합니다. |
+| <a id="layout18-table-1-row-1"></a> 입력과 수집 | 원본 Excel 파일 6개, YouTube·홈페이지와 수동 CSV를 연결합니다. |
 | <a id="layout18-table-1-row-2"></a> 분류 | 목적 3 종·제안 4 종·내부자형/초대형·감성-1/0/1·행동 의도 O/X·토픽을 정리합니다. |
 | <a id="layout18-table-1-row-3"></a> 시트와 분석 | CSV·Excel 사본, 국가별 그래프와 카이제곱·Kruskal–Wallis·상관 분석을 구성합니다. |
 | <a id="layout18-table-1-row-4"></a> 사람 검수 | human 열을 채울 표본을 만들고 Cohen κ·일치율을 계산하는 함수를 제공합니다. |

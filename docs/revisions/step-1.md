@@ -24,7 +24,7 @@
 
 ## 레벨 1 · 입문
 
-[English · same level](../../en/docs/revisions/step-1.md#user-content-reading-level-1)
+[English · same level](../../en/docs/revisions/step-1.md#user-content-reading-level-1) · [다음 · 2차·한·중·일 포켓몬 콘텐츠 비교](step-2.md#user-content-reading-level-1)
 
 <a id="semantic-review-level-1"></a>
 
@@ -62,7 +62,7 @@
 
 ## 레벨 2 · 초급
 
-[English · same level](../../en/docs/revisions/step-1.md#user-content-reading-level-2)
+[English · same level](../../en/docs/revisions/step-1.md#user-content-reading-level-2) · [다음 · 2차·한·중·일 포켓몬 콘텐츠 비교](step-2.md#user-content-reading-level-2)
 
 <a id="semantic-review-level-2"></a>
 
@@ -100,7 +100,7 @@
 
 ## 레벨 3 · 중급
 
-[English · same level](../../en/docs/revisions/step-1.md#user-content-reading-level-3)
+[English · same level](../../en/docs/revisions/step-1.md#user-content-reading-level-3) · [다음 · 2차·한·중·일 포켓몬 콘텐츠 비교](step-2.md#user-content-reading-level-3)
 
 <a id="semantic-review-level-3"></a>
 
@@ -138,7 +138,7 @@ GOOGLE_API_KEY와 설치 셀은 새 요청 전에 점검합니다. 예전 설명
 
 ## 레벨 4 · 고급
 
-[English · same level](../../en/docs/revisions/step-1.md#user-content-reading-level-4)
+[English · same level](../../en/docs/revisions/step-1.md#user-content-reading-level-4) · [다음 · 2차·한·중·일 포켓몬 콘텐츠 비교](step-2.md#user-content-reading-level-4)
 
 <a id="semantic-review-level-4"></a>
 
@@ -176,7 +176,7 @@ GOOGLE_API_KEY와 설치 셀은 새 요청 전에 점검합니다. 예전 설명
 
 ## 레벨 5 · 전문가
 
-[English · same level](../../en/docs/revisions/step-1.md#user-content-reading-level-5)
+[English · same level](../../en/docs/revisions/step-1.md#user-content-reading-level-5) · [다음 · 2차·한·중·일 포켓몬 콘텐츠 비교](step-2.md#user-content-reading-level-5)
 
 <a id="semantic-review-level-5"></a>
 

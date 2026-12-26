@@ -24,7 +24,7 @@
 
 ## 레벨 1 · 입문
 
-[English · same level](../../en/docs/revisions/step-2.md#user-content-reading-level-1)
+[English · same level](../../en/docs/revisions/step-2.md#user-content-reading-level-1) · [이전 · 1차·리뷰 감성과 소셜 NPS 파이프라인](step-1.md#user-content-reading-level-1)
 
 <a id="semantic-collection-level-1"></a>
 
@@ -108,7 +108,7 @@
 
 ## 레벨 2 · 초급
 
-[English · same level](../../en/docs/revisions/step-2.md#user-content-reading-level-2)
+[English · same level](../../en/docs/revisions/step-2.md#user-content-reading-level-2) · [이전 · 1차·리뷰 감성과 소셜 NPS 파이프라인](step-1.md#user-content-reading-level-2)
 
 <a id="semantic-collection-level-2"></a>
 
@@ -192,7 +192,7 @@ Wilson은 비율 추정,Cramér’s V/ε² 는 효과 크기,Bonferroni 는 비�
 
 ## 레벨 3 · 중급
 
-[English · same level](../../en/docs/revisions/step-2.md#user-content-reading-level-3)
+[English · same level](../../en/docs/revisions/step-2.md#user-content-reading-level-3) · [이전 · 1차·리뷰 감성과 소셜 NPS 파이프라인](step-1.md#user-content-reading-level-3)
 
 <a id="semantic-collection-level-3"></a>
 
@@ -276,7 +276,7 @@ data의 원자료와 검수 파일을 구분하고 human 열의 채움 상태를
 
 ## 레벨 4 · 고급
 
-[English · same level](../../en/docs/revisions/step-2.md#user-content-reading-level-4)
+[English · same level](../../en/docs/revisions/step-2.md#user-content-reading-level-4) · [이전 · 1차·리뷰 감성과 소셜 NPS 파이프라인](step-1.md#user-content-reading-level-4)
 
 <a id="semantic-collection-level-4"></a>
 
@@ -358,7 +358,7 @@ data의 원자료와 검수 파일을 구분하고 human 열의 채움 상태를
 
 ## 레벨 5 · 전문가
 
-[English · same level](../../en/docs/revisions/step-2.md#user-content-reading-level-5)
+[English · same level](../../en/docs/revisions/step-2.md#user-content-reading-level-5) · [이전 · 1차·리뷰 감성과 소셜 NPS 파이프라인](step-1.md#user-content-reading-level-5)
 
 <a id="semantic-collection-level-5"></a>
 

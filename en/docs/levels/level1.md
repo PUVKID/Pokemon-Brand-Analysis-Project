@@ -18,7 +18,7 @@ The project examines how people express opinions about a brand in reviews and ot
 
 ## Two stages, two sources
 
-Revision 1 develops the workflow on food-brand reviews. Revision 2 compares Pokémon content and comments from selected channels in Korea, China and Japan. Start with the stage that matches your question. A labeled comment describes one collected item.
+Revision 1 develops the workflow on food-brand reviews. Revision 2 compares Pokémon content and comments from selected channels in Korea, China and Japan. Start with the stage that matches your question. A recorded rating still takes priority in the aggregate. An API fallback affects the score only when the review has no rating. The console reports final failures, but the CSV has no field that identifies failed rows. A labeled comment describes one collected item.
 
 ## Stages at this reading level
 

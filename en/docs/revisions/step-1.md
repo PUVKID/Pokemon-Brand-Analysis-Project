@@ -24,7 +24,7 @@ The notebook brings together review collection, available ratings or sentiment-b
 
 ## LEVEL 3 · Practitioner
 
-Read the scoring path and its fallback before comparing groups. Scores of 4–5 enter the promoter group, 3 enters neutral, and 1–2 enters the detractor group.
+The optional Gemini workflow sends every review body to the API for scoring, including reviews with a rating. A recorded rating still takes priority in the aggregate. An API fallback affects the score only when the review has no rating. The console reports final failures, but the CSV has no field that identifies failed rows. Scores of 4–5 enter the promoter group, 3 enters neutral, and 1–2 enters the detractor group.
 
 [Same level in Korean](../../../docs/revisions/step-1.md#user-content-reading-level-3) · [Next stage](step-2.md#user-content-reading-level-3)
 

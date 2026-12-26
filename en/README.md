@@ -171,7 +171,7 @@ These differ from an earlier explanatory table near the beginning of the noteboo
 
 The LLM workflow sends every review body to an external API. If an item still fails after retries and batch splitting, it receives score 3.
 
-These fallback classifications enter the aggregate, so distinguish failure counts from actual neutral responses in the original logs.
+A recorded rating still takes priority in the aggregate. An API fallback affects the score only when the review has no rating. The console reports final failures, but the CSV has no field that identifies failed rows.
 
 Revision 2 compares homepages, social-media posts, and comments across Korea, China, and Japan.
 
@@ -342,7 +342,7 @@ Check both how this fallback mixes with neutral responses and how the metric sub
 | Constraint | What to check |
 | :--- | :--- |
 | **Metric definition** | This is not NPS obtained directly from a formal recommendation-intent survey. |
-| **Fallback value** | Distinguish API-failure score 3 from actual neutral ratings. |
+| **Fallback value** | The CSV cannot distinguish API-fallback scores of 3 from other neutral results on its own. |
 | **Collection conditions** | Page structure, selected samples, and the availability of ratings influence results. |
 | **Installation cells** | Identify package-installation and external-API cells before execution. |
 

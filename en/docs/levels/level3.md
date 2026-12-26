@@ -19,7 +19,7 @@ Compare individual examples with their labels before interpreting the summary ch
 ## Read the saved evidence in sequence
 
 1. Identify the stage, collection period, platform and unit of observation.
-2. For food-brand reviews, check whether the score came from a rating or a sentiment fallback. Scores 4–5 enter the promoter group, 3 the neutral group, and 1–2 the detractor group.
+2. For food-brand reviews, check whether the score came from a rating or a sentiment fallback. A recorded rating still takes priority in the aggregate. An API fallback affects the score only when the review has no rating. The console reports final failures, but the CSV has no field that identifies failed rows. Scores 4–5 enter the promoter group, 3 the neutral group, and 1–2 the detractor group.
 3. For Pokémon channels, compare the published count with the collection and classification rules. Record any manual-review denominator separately.
 4. Treat rerunning collection or calling an external service as a separate step from reading the archived results.
 

@@ -34,6 +34,8 @@ Follow the collection settings and manual CSV templates, then use the published 
 
 Official channels and popular comments form a non-probability sample. Collection limits and sorting affect the sample, and the social-post date filter does not apply in the same way to homepages.
 
+The analysis uses 95% Wilson intervals for the proportions within each collected country sample. The chi-square test compares category distributions, and Cramér’s V describes the strength of association. Check warnings about small expected counts before interpreting the test.
+
 [Same level in Korean](../../../docs/revisions/step-2.md#user-content-reading-level-4) · [Previous stage](step-1.md#user-content-reading-level-4)
 
 <div id="reading-level-5"></div>

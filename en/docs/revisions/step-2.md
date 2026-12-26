@@ -4,7 +4,7 @@
 
 [1 Beginner](#user-content-reading-level-1) · [2 Explorer](#user-content-reading-level-2) · [3 Practitioner](#user-content-reading-level-3) · [4 Advanced](#user-content-reading-level-4) · [5 Expert](#user-content-reading-level-5)
 
-<a id="reading-level-1"></a>
+<div id="reading-level-1"></div>
 
 ## LEVEL 1 · Beginner
 
@@ -12,7 +12,7 @@ The study compares Pokémon homepages, social-media posts and comments from sele
 
 [Same level in Korean](../../../docs/revisions/step-2.md#user-content-reading-level-1) · [Previous stage](step-1.md#user-content-reading-level-1)
 
-<a id="reading-level-2"></a>
+<div id="reading-level-2"></div>
 
 ## LEVEL 2 · Explorer
 
@@ -20,7 +20,7 @@ The workflow classifies homepage and social-post purpose and message, and summar
 
 [Same level in Korean](../../../docs/revisions/step-2.md#user-content-reading-level-2) · [Previous stage](step-1.md#user-content-reading-level-2)
 
-<a id="reading-level-3"></a>
+<div id="reading-level-3"></div>
 
 ## LEVEL 3 · Practitioner
 
@@ -28,7 +28,7 @@ Follow the collection settings and manual CSV templates, then use the published 
 
 [Same level in Korean](../../../docs/revisions/step-2.md#user-content-reading-level-3) · [Previous stage](step-1.md#user-content-reading-level-3)
 
-<a id="reading-level-4"></a>
+<div id="reading-level-4"></div>
 
 ## LEVEL 4 · Advanced
 
@@ -36,7 +36,7 @@ Official channels and popular comments form a non-probability sample. Collection
 
 [Same level in Korean](../../../docs/revisions/step-2.md#user-content-reading-level-4) · [Previous stage](step-1.md#user-content-reading-level-4)
 
-<a id="reading-level-5"></a>
+<div id="reading-level-5"></div>
 
 ## LEVEL 5 · Expert
 

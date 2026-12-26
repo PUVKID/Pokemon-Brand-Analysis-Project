@@ -4,7 +4,7 @@
 
 [1 Beginner](#user-content-reading-level-1) · [2 Explorer](#user-content-reading-level-2) · [3 Practitioner](#user-content-reading-level-3) · [4 Advanced](#user-content-reading-level-4) · [5 Expert](#user-content-reading-level-5)
 
-<a id="reading-level-1"></a>
+<div id="reading-level-1"></div>
 
 ## LEVEL 1 · Beginner
 
@@ -12,7 +12,7 @@ The precursor notebook uses food-brand reviews to test an analysis workflow. Rev
 
 [Same level in Korean](../../../docs/revisions/step-1.md#user-content-reading-level-1) · [Next stage](step-2.md#user-content-reading-level-1)
 
-<a id="reading-level-2"></a>
+<div id="reading-level-2"></div>
 
 ## LEVEL 2 · Explorer
 
@@ -20,7 +20,7 @@ The notebook brings together review collection, available ratings or sentiment-b
 
 [Same level in Korean](../../../docs/revisions/step-1.md#user-content-reading-level-2) · [Next stage](step-2.md#user-content-reading-level-2)
 
-<a id="reading-level-3"></a>
+<div id="reading-level-3"></div>
 
 ## LEVEL 3 · Practitioner
 
@@ -28,7 +28,7 @@ Read the scoring path and its fallback before comparing groups. Scores of 4–5 
 
 [Same level in Korean](../../../docs/revisions/step-1.md#user-content-reading-level-3) · [Next stage](step-2.md#user-content-reading-level-3)
 
-<a id="reading-level-4"></a>
+<div id="reading-level-4"></div>
 
 ## LEVEL 4 · Advanced
 
@@ -36,7 +36,7 @@ Keyword scoring weights the first match position. Repeated occurrences do not ad
 
 [Same level in Korean](../../../docs/revisions/step-1.md#user-content-reading-level-4) · [Next stage](step-2.md#user-content-reading-level-4)
 
-<a id="reading-level-5"></a>
+<div id="reading-level-5"></div>
 
 ## LEVEL 5 · Expert
 

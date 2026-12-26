@@ -19,10 +19,10 @@ Keep the content type visible when reading the distribution.
 | Record | What the analysis labels |
 | --- | --- |
 | Revision 1 food-brand reviews | A review rating or a sentiment-based score, then a promoter, neutral or detractor group. |
-
-A recorded rating still takes priority in the aggregate. An API fallback affects the score only when the review has no rating. The console reports final failures, but the CSV has no field that identifies failed rows.
 | Revision 2 homepages and social posts | Purpose and message categories. |
 | Revision 2 comments | Sentiment and behavioral intent, with topic analysis supporting comparisons. |
+
+A recorded rating still takes priority in the aggregate. An API fallback affects the score only when the review has no rating. The console reports final failures, but the CSV has no field that identifies failed rows.
 
 Use the unit described in each table. A homepage and a comment are different observations.
 

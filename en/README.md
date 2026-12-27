@@ -107,6 +107,11 @@ The Revision 2 notebook collects content from Korean, Chinese, and Japanese chan
 | **Visualization** | Data summaries, comparison tables, and graphs |
 | **Review support** | Human-review samples and Cohen's κ calculation functions |
 
+![Flow diagram · Channel links and Excel → Collect and organize → Manual CSV → Automated classification → CSV and Excel copies → Country comparison tables and graphs → Human-review samples](../docs/images/portfolio-flow/1ae43e82a3179d14.png)
+
+<details>
+<summary>Mermaid source</summary>
+
 ```mermaid
 flowchart LR
     A[Channel links and Excel] --> C[Collect and organize]
@@ -116,6 +121,8 @@ flowchart LR
     E --> F[Country comparison tables and graphs]
     D --> G[Human-review samples]
 ```
+
+</details>
 
 <div id="repository-structure"></div>
 

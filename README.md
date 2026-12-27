@@ -103,6 +103,11 @@
 | **시각화** | 데이터 현황·비교표·그래프 생성 |
 | **검수 보조** | 사람 검수용 표본과 Cohen's κ 계산 함수 |
 
+![흐름도 · 채널 링크와 Excel → 수집과 정리 → 수동 CSV → 자동 분류 → CSV와 Excel 사본 → 국가별 비교표와 그래프 → 사람 검수 표본](docs/images/portfolio-flow/46497dfb016078c6.png)
+
+<details>
+<summary>Mermaid 원문</summary>
+
 ```mermaid
 flowchart LR
     A[채널 링크와 Excel] --> C[수집과 정리]
@@ -112,6 +117,8 @@ flowchart LR
     E --> F[국가별 비교표와 그래프]
     D --> G[사람 검수 표본]
 ```
+
+</details>
 
 <div id="repository-structure"></div>
 

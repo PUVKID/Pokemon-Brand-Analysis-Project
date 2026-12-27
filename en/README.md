@@ -19,7 +19,7 @@
 
 <a id="-pokémon-brand-analysis-project"></a>
 
-The first revision tests review scoring with food-brand data. The second classifies content and comments from selected Pokémon channels in Korea, China, and Japan.
+Revision 1 uses food-brand review ratings, or sentiment scores when ratings are missing, to group reviews. The archived Pokémon sample in Revision 2 contains YouTube posts and comments from Korea and Japan, plus homepage posts from Korea, China and Japan.
 
 <!-- reading-levels17:start -->
 

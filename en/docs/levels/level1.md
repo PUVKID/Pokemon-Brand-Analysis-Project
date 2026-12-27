@@ -18,7 +18,9 @@ The project examines how people express opinions about a brand in reviews and ot
 
 ## Two stages, two sources
 
-Revision 1 develops the workflow on food-brand reviews. Revision 2 compares Pokémon content and comments from selected channels in Korea, China and Japan. Start with the stage that matches your question. A recorded rating still takes priority in the aggregate. An API fallback affects the score only when the review has no rating. The console reports final failures, but the CSV has no field that identifies failed rows. A labeled comment describes one collected item.
+Revision 1 uses food-brand review ratings, or sentiment scores when ratings are missing, to group reviews. The archived Pokémon sample in Revision 2 contains YouTube posts and comments from Korea and Japan, plus homepage posts from Korea, China and Japan.
+
+In Revision 1, choosing the Gemini option sends every review body to the API, including reviews with a rating. The aggregate still uses the recorded rating first. For unrated reviews, a failed API call can enter the neutral group as a fallback score of 3. The CSV has no separate failure field.
 
 ## Stages at this reading level
 

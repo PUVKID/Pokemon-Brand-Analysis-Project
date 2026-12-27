@@ -41,7 +41,7 @@ Field: Natural language processing › Sentiment and content classification › 
 
 [Quick start](#quick-start) · [Repository structure](#repository-structure) · [Data](#data-settings)
 
-[All-revisions index (Korean source)](../docs/REVISION_INDEX.md) ·
+[All-revisions index (Korean source)](../docs/REVISION_INDEX.md) · [English revision index](docs/REVISION_INDEX.md) ·
 [Core components](#input-processing-output)
 
 <a id="-주요-개발-내용"></a>
